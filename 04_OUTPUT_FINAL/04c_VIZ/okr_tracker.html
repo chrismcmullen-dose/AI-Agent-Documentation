@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OKR Performance — 2026 1H · Dose</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --ink: #1B3A2A;
+  --ink-light: #2E5940;
+  --ink-muted: #5A7D6A;
+  --ink-soft: #8BA89A;
+  --bg: #FFFFFF;
+  --card-bg: #F8FBF9;
+  --border: #D3E3D8;
+  --cream: #F0F5F1;
+  --radius: 8px;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  /* Dose V1 — Table 1: Quantitative (Forest Green) */
+  --green: #5A8A4A;
+  --green-dark: #3D6B30;
+  --green-bg: #F0F5F1;
+  --green-header: #1B3A2A;
+  --green-border: #D3E3D8;
+  --green-rollup: #E2EDE5;
+
+  /* Dose V1 — Table 2: Milestones (Terra Cotta) */
+  --accent: #C45A3C;
+  --accent-dark: #A24830;
+  --accent-bg: #FDF5F3;
+  --accent-header: #C45A3C;
+  --accent-border: #EACDC6;
+  --accent-rollup: #F5E5E0;
+
+  /* Status pills — Dose palette */
+  --status-on-track-bg: #E8F2E5;
+  --status-on-track-text: #3D6B30;
+  --status-behind-bg: #FFF0E0;
+  --status-behind-text: #B07830;
+  --status-at-risk-bg: #FDEBE7;
+  --status-at-risk-text: #A24830;
+  --status-completed-bg: #E0F2FE;
+  --status-completed-text: #0284C7;
+  --status-not-started-bg: #F1F5F3;
+  --status-not-started-text: #5A7D6A;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-serif);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Masthead (non-sticky — keeps it out of the way of table headers) ─── */
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 48px;
+  border-top: 4px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--bg);
+}
+.wordmark { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+.subtitle { display: block; font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-muted); letter-spacing: 0.05em; text-transform: uppercase; margin-top: 2px; }
+.masthead-meta { display: flex; align-items: center; gap: 24px; }
+.meta-block { text-align: right; }
+.meta-label { display: block; font-family: var(--font-mono); font-size: 0.6rem; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.meta-value { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600; }
+.user-block { display: flex; align-items: center; gap: 8px; padding-left: 24px; border-left: 1px solid var(--border); }
+.user-avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; }
+.user-name { font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-light); }
+
+.container { max-width: 100%; margin: 0 auto; padding: 32px 48px 64px; }
+.refresh-note { font-family: var(--font-mono); font-size: 0.65rem; color: var(--ink-muted); margin-bottom: 28px; }
+
+/* ─── Table Section ─── */
+.table-section { margin-bottom: 56px; }
+
+.table-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  color: #fff;
+}
+.table-header.green { background: var(--green-header); }
+.table-header.accent { background: var(--accent-header); }
+.table-header-icon { font-size: 1.1rem; }
+.table-header-title { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; }
+.table-header-count { font-family: var(--font-mono); font-size: 0.65rem; opacity: 0.7; margin-left: auto; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* ─── Matrix Table ─── */
+.matrix-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.matrix {
+  width: 100%;
+  min-width: 1500px;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.matrix thead th {
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 2px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.matrix.green thead th { background: var(--green-bg); color: var(--green-dark); border-bottom-color: var(--green-border); }
+.matrix.accent thead th { background: var(--accent-bg); color: var(--accent-dark); border-bottom-color: var(--accent-border); }
+
+.matrix thead th.col-section { text-align: left; min-width: 140px; }
+.matrix thead th.col-function { text-align: left; min-width: 110px; }
+.matrix thead th.col-kr { text-align: left; min-width: 200px; }
+.matrix thead th.col-owner { text-align: left; min-width: 100px; }
+.matrix thead th.col-num-target { text-align: center; min-width: 100px; }
+.matrix thead th.col-month { min-width: 70px; }
+.matrix thead th.col-rollup { min-width: 80px; font-weight: 700; }
+.matrix thead th.col-status { min-width: 90px; }
+.matrix thead th.col-target { text-align: left; min-width: 180px; }
+
+/* Rollup column highlight */
+.matrix.green thead th.col-rollup { background: var(--green-rollup); }
+.matrix.accent thead th.col-rollup { background: var(--accent-rollup); }
+
+/* ─── Milestone Table (Table 2 — no time-series) ─── */
+.milestone-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.milestone-table thead th {
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 2px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--accent-dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  white-space: nowrap;
+}
+.milestone-table thead th.col-status,
+.milestone-table thead th.col-due { text-align: center; }
+
+.milestone-table tbody td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+.milestone-table tbody tr:nth-child(even) td { background: var(--accent-bg); }
+
+.milestone-table tbody td.td-section {
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  min-width: 150px;
+}
+.milestone-table tbody td.td-function {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  min-width: 120px;
+}
+.milestone-table tbody td.td-kr {
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  color: var(--ink);
+  min-width: 240px;
+}
+.milestone-table tbody td.td-owner {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+  min-width: 140px;
+}
+.milestone-table tbody td.td-due {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: center;
+  white-space: nowrap;
+  min-width: 90px;
+}
+.milestone-table tbody td.td-status { text-align: center; min-width: 100px; }
+.milestone-table tbody td.td-desc {
+  font-family: var(--font-serif);
+  font-size: 0.72rem;
+  color: var(--ink-light);
+  line-height: 1.4;
+  min-width: 220px;
+}
+
+.matrix tbody td {
+  padding: 9px 12px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+/* Zebra striping — Dose cream */
+.matrix.green tbody tr:nth-child(even) td { background: var(--green-bg); }
+.matrix.accent tbody tr:nth-child(even) td { background: var(--accent-bg); }
+
+/* Left-aligned text columns */
+.matrix tbody td.td-section,
+.matrix tbody td.td-function,
+.matrix tbody td.td-kr,
+.matrix tbody td.td-owner,
+.matrix tbody td.td-target {
+  text-align: left;
+}
+
+.matrix tbody td.td-section {
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.matrix tbody td.td-function {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.matrix tbody td.td-kr {
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  color: var(--ink);
+}
+
+.matrix tbody td.td-owner {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.matrix tbody td.td-num-target {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.matrix tbody td.td-target {
+  font-family: var(--font-serif);
+  font-size: 0.72rem;
+  color: var(--ink-light);
+  line-height: 1.4;
+}
+
+/* Monthly cells */
+.matrix tbody td.td-month {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+/* Rollup columns — bold */
+.matrix.green tbody td.td-rollup { font-weight: 700; color: var(--green-dark); background: rgba(226,237,229,0.4); }
+.matrix.accent tbody td.td-rollup { font-weight: 700; color: var(--accent-dark); background: rgba(245,229,224,0.4); }
+
+/* Status pill */
+.pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.pill-on-track { background: var(--status-on-track-bg); color: var(--status-on-track-text); }
+.pill-behind { background: var(--status-behind-bg); color: var(--status-behind-text); }
+.pill-at-risk { background: var(--status-at-risk-bg); color: var(--status-at-risk-text); }
+.pill-completed { background: var(--status-completed-bg); color: var(--status-completed-text); }
+.pill-not-started { background: var(--status-not-started-bg); color: var(--status-not-started-text); }
+
+/* At Risk pulse */
+.pill-at-risk { animation: pulse-risk 2s ease-in-out infinite; }
+@keyframes pulse-risk {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+/* Footer */
+.footer { border-top: 1px solid var(--border); padding: 24px 48px; }
+.footer-content { display: flex; justify-content: space-between; align-items: center; }
+.footer-credits { font-family: var(--font-mono); font-size: 0.65rem; color: var(--ink-muted); }
+.footer-legend { display: flex; gap: 12px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 6px; }
+
+@media (max-width: 1100px) {
+  .masthead { padding: 16px 24px; }
+  .container { padding: 24px 16px; }
+}
+@media (max-width: 720px) {
+  .masthead { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .footer-content { flex-direction: column; gap: 12px; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <h1 class="wordmark">OKR Performance</h1>
+    <span class="subtitle">2026 1H &middot; Dose</span>
+  </div>
+  <div class="masthead-meta">
+    <div class="meta-block"><span class="meta-label">Period</span><span class="meta-value">1H 2026</span></div>
+    <div class="meta-block"><span class="meta-label">Refreshed</span><span class="meta-value">May 19, 2026</span></div>
+    <div class="meta-block"><span class="meta-label">Week</span><span class="meta-value">W21</span></div>
+    <div class="user-block"><span class="user-avatar">CM</span><span class="user-name">Chris McMullen</span></div>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="refresh-note">refreshed daily 8:15am est</div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- TABLE 1: MEASURABLE QUANTITATIVE METRICS   -->
+  <!-- 17 KRs — pure numbers only                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="table-section">
+    <div class="table-header green">
+      <span class="table-header-icon">&#x1F4CA;</span>
+      <span class="table-header-title">Measurable OKRs &middot; Quantitative Metrics</span>
+      <span class="table-header-count">17 Key Results</span>
+    </div>
+    <div class="matrix-wrap">
+      <table class="matrix green">
+        <thead>
+          <tr>
+            <th class="col-section">Section</th>
+            <th class="col-function">Function</th>
+            <th class="col-kr">Key Result Metric</th>
+            <th class="col-owner">Owner</th>
+            <th class="col-num-target">Target</th>
+            <th class="col-month">Jan</th>
+            <th class="col-month">Feb</th>
+            <th class="col-month">Mar</th>
+            <th class="col-rollup">Q1 Roll</th>
+            <th class="col-month">Apr</th>
+            <th class="col-month">May</th>
+            <th class="col-month">Jun</th>
+            <th class="col-rollup">Q2 Roll</th>
+            <th class="col-status">1H Status</th>
+            <th class="col-target">1H Target</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Healthy Aging Platform — Brand -->
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">NPS Score</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Brand Equity Score</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Share of Voice (%)</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Aided Awareness (%)</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Unaided Awareness (%)</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Organic Search Volume</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-num-target">TBD</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Meaningful lift by EOY</td>
+          </tr>
+          <!-- Healthy Aging Platform — Acquisition -->
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Acquisition</td>
+            <td class="td-kr">Monthly DTC Spend</td>
+            <td class="td-owner">Ari / Madeline</td>
+            <td class="td-num-target">&gt;$10M/mo</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">Spend &gt;$10M/mo during 1H&rsquo;26</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Acquisition</td>
+            <td class="td-kr">DTC CAC</td>
+            <td class="td-owner">Ari / Madeline</td>
+            <td class="td-num-target">&lt;$225</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">&lt;$225 DTC CAC threshold</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Acquisition</td>
+            <td class="td-kr">LTV:CAC Ratio (Y1 DTC Sub)</td>
+            <td class="td-owner">Ari / Madeline</td>
+            <td class="td-num-target">2.5x</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">Approaching 2.5x ratio efficiency</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Acquisition</td>
+            <td class="td-kr">Monthly New Cholesterol Customers</td>
+            <td class="td-owner">Ari / Madeline</td>
+            <td class="td-num-target">6k/mo</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">Ramp from ~3k/mo to 6k/mo by June</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Acquisition</td>
+            <td class="td-kr">Cholesterol CAC</td>
+            <td class="td-owner">Ari / Madeline</td>
+            <td class="td-num-target">~$200</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">Drive from ~$300 down to ~$200</td>
+          </tr>
+          <!-- Healthy Aging Platform — Science -->
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science</td>
+            <td class="td-kr">Clinical Trials Published</td>
+            <td class="td-owner">Guru / Vasu</td>
+            <td class="td-num-target">3</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-at-risk">At Risk</span></td>
+            <td class="td-target">Publish 3 more clinical trials</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science</td>
+            <td class="td-kr">Science Partnerships Established</td>
+            <td class="td-owner">Guru / Vasu</td>
+            <td class="td-num-target">4+</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-at-risk">At Risk</span></td>
+            <td class="td-target">Establish 4+ science partnerships</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science</td>
+            <td class="td-kr">Medical Advisory Board Members</td>
+            <td class="td-owner">Guru / Vasu</td>
+            <td class="td-num-target">8+</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-at-risk">At Risk</span></td>
+            <td class="td-target">8+ members on advisory board</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science</td>
+            <td class="td-kr">KOLs Onboarded</td>
+            <td class="td-owner">Guru / Vasu</td>
+            <td class="td-num-target">20+</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-at-risk">At Risk</span></td>
+            <td class="td-target">Onboard 20+ KOLs</td>
+          </tr>
+          <!-- Customer Journey — Retention -->
+          <tr>
+            <td class="td-section">Customer Journey</td>
+            <td class="td-function">Retention</td>
+            <td class="td-kr">M3 DTC Subscription Retention</td>
+            <td class="td-owner">Thomas / Libby</td>
+            <td class="td-num-target">44%</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">Improve M3 from 38% to 44% by 6/30</td>
+          </tr>
+          <!-- Customer Journey — Supply Chain -->
+          <tr>
+            <td class="td-section">Customer Journey</td>
+            <td class="td-function">Supply Chain</td>
+            <td class="td-kr">New Packing Lines Set Up</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-num-target">3&ndash;5</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Set up 3&ndash;5 new packing lines</td>
+          </tr>
+          <!-- Channel Expansion — HCP -->
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">IQVIA Clinic Contacts (4+ touches)</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-num-target">2,893</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Contact all 2,893 clinics 4+ times</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">GIs/Hepatologists Contacted</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-num-target">2.5k</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Contact 2.5k GIs/Hepatologists</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">GI/Hepatologist Sample Acceptance Rate</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-num-target">20%</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Achieve 20% sample acceptance rate</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">Trade Shows Attended</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-num-target">9</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">9 trade shows fully attended</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">Meaningful Trade Show Leads</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-num-target">2k+</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-target">Capture 2k+ meaningful leads</td>
+          </tr>
+          <!-- Channel Expansion — Retail -->
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Retail</td>
+            <td class="td-kr">1H&rsquo;26 Retail Revenue</td>
+            <td class="td-owner">Johnny</td>
+            <td class="td-num-target">~$12M</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">2X retail revenue to ~$12M for 1H&rsquo;26</td>
+          </tr>
+          <!-- Channel Expansion — Supply Chain (JV) -->
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Supply Chain (JV)</td>
+            <td class="td-kr">Gross Margin Improvement</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-num-target">+100bps</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-month">&mdash;</td><td class="td-rollup">&mdash;</td>
+            <td><span class="pill pill-behind">Behind</span></td>
+            <td class="td-target">+100bps by 6/30 through cost savings</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- TABLE 2: STRATEGIC MILESTONES — compact format -->
+  <!-- 17 Project Gates · no monthly time-series      -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section class="table-section">
+    <div class="table-header accent">
+      <span class="table-header-icon">&#x1F3AF;</span>
+      <span class="table-header-title">Strategic Milestones &middot; Project Gates</span>
+      <span class="table-header-count">17 Project Gates</span>
+    </div>
+    <div class="matrix-wrap">
+      <table class="milestone-table">
+        <thead>
+          <tr>
+            <th>Section</th>
+            <th>Function</th>
+            <th>Project Gate / Deliverable</th>
+            <th>Owner</th>
+            <th class="col-due">Due</th>
+            <th class="col-status">Status</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">Brand refresh live on site</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Launch brand refresh live on site</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Brand</td>
+            <td class="td-kr">New branded materials across channels</td>
+            <td class="td-owner">Madeline</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Implement across omnichannel touchpoints</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science / Reg</td>
+            <td class="td-kr">BP Clinical Complete</td>
+            <td class="td-owner">Guru / Isadora / Christina</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">Complete BP clinical protocols</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science / Reg</td>
+            <td class="td-kr">Claims Document Complete</td>
+            <td class="td-owner">Guru / Isadora / Christina</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">Finalized claims document</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science / Reg</td>
+            <td class="td-kr">Blood Pressure SKU Launched</td>
+            <td class="td-owner">Guru / Isadora / Christina</td>
+            <td class="td-due">8/10</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">Launch by 5/31 &rarr; 6/29 &rarr; 8/10</td>
+          </tr>
+          <tr>
+            <td class="td-section">Healthy Aging Platform</td>
+            <td class="td-function">Science / Reg</td>
+            <td class="td-kr">Blood Sugar Formulation &amp; Study Finalized</td>
+            <td class="td-owner">Guru / Isadora / Christina</td>
+            <td class="td-due">&mdash;</td>
+            <td class="td-status"><span class="pill pill-not-started">Not Started</span></td>
+            <td class="td-desc">Finalize formulation and active study</td>
+          </tr>
+          <tr>
+            <td class="td-section">Customer Journey</td>
+            <td class="td-function">Supply Chain</td>
+            <td class="td-kr">Loyalty Gifting Packaging/Fulfilment Solution Live</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Packaging/fulfilment solution for loyalty gifting</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">HCP Site Launched</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">3/1</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Launch HCP site by 3/1</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">IQVIA Clinic Contacts (4+ touches)</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Contact all 2,893 clinics 4+ times</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">GIs/Hepatologists Contacted</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Contact 2.5k GIs/Hepatologists</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">GI/Hepatologist Sample Acceptance Rate</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Achieve 20% sample acceptance rate</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">Trade Shows Attended</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">9 trade shows fully attended</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">HCP</td>
+            <td class="td-kr">Meaningful Trade Show Leads</td>
+            <td class="td-owner">Alix</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-on-track">On Track</span></td>
+            <td class="td-desc">Capture 2k+ meaningful leads</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Retail</td>
+            <td class="td-kr">1H&rsquo;26 Retail Revenue</td>
+            <td class="td-owner">Johnny</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">2X retail revenue to ~$12M for 1H&rsquo;26</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Supply Chain (JV)</td>
+            <td class="td-kr">First Production Run</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-due">2/15</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">First run complete by Feb 15</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Supply Chain (JV)</td>
+            <td class="td-kr">Retention Support Supply Chain Set Up</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-due">1H &rsquo;26</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">Shot glass removal, gifting, 30ct lines optimized</td>
+          </tr>
+          <tr>
+            <td class="td-section">Channel Expansion</td>
+            <td class="td-function">Supply Chain (JV)</td>
+            <td class="td-kr">Gross Margin Improvement</td>
+            <td class="td-owner">Abid / Salim</td>
+            <td class="td-due">6/30</td>
+            <td class="td-status"><span class="pill pill-behind">Behind</span></td>
+            <td class="td-desc">+100bps by 6/30 through cost savings</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <span class="footer-credits">OKR Performance &middot; DoseDaily Data Team &middot; Built with Datacore</span>
+    <div class="footer-legend">
+      <span class="legend-item"><span class="pill pill-on-track">On Track</span></span>
+      <span class="legend-item"><span class="pill pill-behind">Behind</span></span>
+      <span class="legend-item"><span class="pill pill-at-risk">At Risk</span></span>
+      <span class="legend-item"><span class="pill pill-completed">Completed</span></span>
+      <span class="legend-item"><span class="pill pill-not-started">Not Started</span></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

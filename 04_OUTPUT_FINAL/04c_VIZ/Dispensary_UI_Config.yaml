@@ -1,0 +1,314 @@
+# The Dispensary — Dashboard Configuration
+# Schema: §8 of dispensary_homepage_brief.md
+# Each dashboard emits freshness metadata to /metadata/{dashboard-id}.json
+# Freshness pip color computed at render time per §6 rules
+
+sections:
+  - id: "01"
+    icon: "💊"
+    name: "The Daily Dose"
+    audience: "Leadership / everyone"
+    blurb: "The high-level health check for the entire brand."
+    dashboards:
+      - id: "omnichannel-executive-summary"
+        title: "Omnichannel Executive Summary"
+        description: "The flagship WBR — scorecard, omnichannel performance, weekly exec readout posted to Slack."
+        url: "/wbr"
+        owner: "Chris McMullen"
+        cadence: "weekly"
+        expected_refresh: "Mon 06:00 PT"
+        audience: "exec"
+        featured: true
+
+      - id: "full-body-scan-blended-pl"
+        title: "Full Body Scan · Blended P&L"
+        description: "Unit economics across DTC, Amazon, and Retail channels. Margin-adjusted with Option 2 fulfillment."
+        url: "/dashboards/full-body-scan-blended-pl"
+        owner: "Brian / Salma"
+        cadence: "monthly"
+        expected_refresh: "1st of month"
+        audience: "finance"
+
+      - id: "total-brand-growth-market-share"
+        title: "Total Brand Growth & Market Share"
+        description: "Brand growth trajectory with SPINS retail data + Amazon market share context."
+        url: "/dashboards/total-brand-growth-market-share"
+        owner: "Brian"
+        cadence: "monthly"
+        expected_refresh: "1st of month"
+        audience: "exec"
+
+  - id: "02"
+    icon: "🎯"
+    name: "DTC Stream"
+    audience: "Marketing / growth"
+    blurb: "Shopify, subscriptions, and the customer relationship — front to back."
+    dashboards:
+      - id: "shopify-web-performance"
+        title: "Shopify / Web Performance"
+        description: "Acquisition funnel, CVR, attribution (first-click, last-click, linear). Daily refresh from GA4 + Shopify."
+        url: "/dashboards/shopify-web-performance"
+        owner: "Ari"
+        cadence: "daily"
+        expected_refresh: "06:00 PT"
+        audience: "growth"
+
+      - id: "refill-rate-retention-subscriptions"
+        title: "Refill Rate · Retention & Subscriptions"
+        description: "Subscription pool health, dunning recovery, save rates, cancel-flow effectiveness via Skio."
+        url: "/dashboards/refill-rate-retention-subscriptions"
+        owner: "Thomas / Jess"
+        cadence: "weekly"
+        expected_refresh: "Mon 08:00 PT"
+        audience: "growth"
+
+      - id: "email-sms-marketing"
+        title: "Email & SMS Marketing"
+        description: "Klaviyo flows, campaign performance, segment revenue attribution. Weekly digest."
+        url: "/dashboards/email-sms-marketing"
+        owner: "Jess"
+        cadence: "weekly"
+        expected_refresh: "Mon 08:00 PT"
+        audience: "marketing"
+
+      - id: "ltv-by-cohort-sku"
+        title: "LTV by Cohort & SKU"
+        description: "Predicted vs realized LTV (LTR × 0.67 margin). Cohort curves by product category and acquisition channel."
+        url: "/dashboards/ltv-by-cohort-sku"
+        owner: "Chris"
+        cadence: "monthly"
+        expected_refresh: "5th of month"
+        audience: "growth"
+
+  - id: "03"
+    icon: "📦"
+    name: "The Amazon Aisle"
+    audience: "Marketplace manager"
+    blurb: "Listings, ads, and inventory on the world's biggest shelf."
+    dashboards:
+      - id: "amazon-sales-advertising"
+        title: "Amazon Sales & Advertising"
+        description: "ACoS, TACoS, organic vs paid split. Daily refresh from Amazon SP-API + Amazon Ads."
+        url: "/dashboards/amazon-sales-advertising"
+        owner: "Lindsay"
+        cadence: "daily"
+        expected_refresh: "08:00 PT"
+        audience: "marketplace"
+
+      - id: "buy-box-seller-health"
+        title: "Buy Box & Seller Health"
+        description: "Buy box win rate, account health score, IPI, policy compliance. Daily automated check."
+        url: "/dashboards/buy-box-seller-health"
+        owner: "Lindsay"
+        cadence: "daily"
+        expected_refresh: "08:00 PT"
+        audience: "marketplace"
+
+      - id: "fba-inbound-tracking"
+        title: "FBA Inbound Tracking"
+        description: "Receive times, in-transit inventory, sell-through rate, restock recommendations."
+        url: "/dashboards/fba-inbound-tracking"
+        owner: "Lindsay / Joe"
+        cadence: "daily"
+        expected_refresh: "08:00 PT"
+        audience: "marketplace"
+
+  - id: "04"
+    icon: "🛒"
+    name: "The Retail Shelf"
+    audience: "Sales / wholesale team"
+    blurb: "SPINS, key accounts, and what's moving off shelves."
+    dashboards:
+      - id: "retailer-deep-dives"
+        title: "Retailer Deep-Dives"
+        description: "Sprouts, Whole Foods, Target, Walmart — per-retailer velocity, distribution, and promo lift."
+        url: "/dashboards/retailer-deep-dives"
+        owner: "Johnny"
+        cadence: "weekly"
+        expected_refresh: "Tue 10:00 PT"
+        audience: "sales"
+
+      - id: "regional-performance-velocity"
+        title: "Regional Performance & Velocity"
+        description: "Units per store per week (UPSPW) by region, out-of-stock alerts, distribution gaps."
+        url: "/dashboards/regional-performance-velocity"
+        owner: "Johnny"
+        cadence: "weekly"
+        expected_refresh: "Tue 10:00 PT"
+        audience: "sales"
+
+      - id: "wholesale-account-status"
+        title: "Wholesale Account Status"
+        description: "Purchase orders, AR aging, trade spend effectiveness. Monthly reconciliation."
+        url: "/dashboards/wholesale-account-status"
+        owner: "Johnny / Salma"
+        cadence: "monthly"
+        expected_refresh: "5th of month"
+        audience: "finance"
+
+  - id: "05"
+    icon: "🚚"
+    name: "Ops & Care"
+    audience: "Ops manager / CX team"
+    blurb: "The engine room — getting product into hands and keeping people happy."
+    dashboards:
+      - id: "inventory-ingredients-closet"
+        title: "Inventory · The Ingredients Closet"
+        description: "Stock on hand, days-of-supply by SKU, reorder point alerts, warehouse allocation."
+        url: "/dashboards/inventory-ingredients-closet"
+        owner: "Joe"
+        cadence: "daily"
+        expected_refresh: "06:00 PT"
+        audience: "ops"
+
+      - id: "fulfillment-shipping-speed"
+        title: "Fulfillment & Shipping Speed"
+        description: "SLA adherence, carrier mix, ship cost per order, on-time delivery rate."
+        url: "/dashboards/fulfillment-shipping-speed"
+        owner: "Joe"
+        cadence: "daily"
+        expected_refresh: "06:00 PT"
+        audience: "ops"
+
+      - id: "cx-health"
+        title: "CX Health"
+        description: "Gorgias ticket volume, CSAT scores, resolution times, sentiment analysis."
+        url: "/dashboards/cx-health"
+        owner: "Abid"
+        cadence: "daily"
+        expected_refresh: "06:00 PT"
+        audience: "cx"
+
+      - id: "returns-damages-spillage-report"
+        title: "Returns & Damages · Spillage Report"
+        description: "Return rates by SKU and reason code, damage claims, net loss tracking."
+        url: "/dashboards/returns-damages-spillage-report"
+        owner: "Joe"
+        cadence: "weekly"
+        expected_refresh: "Mon 10:00 PT"
+        audience: "ops"
+
+  - id: "06"
+    icon: "🔬"
+    name: "The Lab"
+    audience: "Data analyst / tech"
+    blurb: "Where we make sure the formula is right and the pipes aren't leaking."
+    dashboards:
+      - id: "purity-test-data-health"
+        title: "The Purity Test · Data Health"
+        description: "Master data-quality dashboard. Red pip flashes if any source is lagging or broken. Live 5-min refresh."
+        url: "/dashboards/purity-test"
+        owner: "Chris"
+        cadence: "live"
+        expected_refresh: "5min"
+        audience: "data"
+        featured: true
+        ribbon: "FLAGSHIP"
+
+      - id: "data-freshness-tracker"
+        title: "Data Freshness Tracker"
+        description: "Per-table SLA monitoring, last-refreshed timestamps, drift detection across all sources."
+        url: "/dashboards/data-freshness-tracker"
+        owner: "Chris"
+        cadence: "live"
+        expected_refresh: "5min"
+        audience: "data"
+
+      - id: "source-connection-health"
+        title: "Source Connection Health"
+        description: "API uptime per source (Hevo, Skio, Klaviyo, Amazon SP-API), error-rate alerts to #data-alerts."
+        url: "/dashboards/source-connection-health"
+        owner: "Chris"
+        cadence: "live"
+        expected_refresh: "5min"
+        audience: "data"
+
+      - id: "anomaly-detection-contamination-alerts"
+        title: "Anomaly Detection · Contamination Alerts"
+        description: "Row-count anomalies, schema drift detection, statistical outlier alerts. Work in progress."
+        url: "/dashboards/anomaly-detection"
+        owner: "Chris"
+        cadence: "daily"
+        expected_refresh: "06:00 PT"
+        audience: "data"
+        ribbon: "DEV"
+
+      - id: "sandbox-report-drafts"
+        title: "Sandbox · Report Drafts"
+        description: "Pre-promotion dashboards for stakeholder review before going live."
+        url: "/dashboards/sandbox"
+        owner: "Chris"
+        cadence: "varies"
+        expected_refresh: "on-demand"
+        audience: "data"
+        ribbon: "NEW"
+
+# Purity Test — monitored data sources (§5)
+# Used by the Purity Test dashboard to check source health
+purity_test_sources:
+  - name: "Shopify"
+    dataset: "dosedaily-raw.hevo_dataset_dosedaily_raw_LVdb"
+    expected_cadence: "hourly"
+    check_table: "orders"
+    check_column: "__hevo__ingested_at"
+
+  - name: "Amazon SP-API"
+    dataset: "dosedaily-raw.amazon_sp"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+  - name: "Skio"
+    dataset: "dosedaily-raw.skio_subscriptions"
+    expected_cadence: "hourly"
+    check_table: "Order"
+    check_column: "updatedAt"
+
+  - name: "Klaviyo"
+    dataset: "dosedaily-raw.klaviyo"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+  - name: "BigQuery (Prod)"
+    dataset: "dosedaily-prod"
+    expected_cadence: "daily"
+    check_table: "fct_orders.orders"
+    check_column: "updated_at"
+
+  - name: "SPINS"
+    dataset: "dosedaily-raw.spins"
+    expected_cadence: "weekly"
+    check_table: null
+    check_column: null
+
+  - name: "Triple Whale"
+    dataset: "dosedaily-raw.triple_whale"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+  - name: "ShipStation"
+    dataset: "dosedaily-raw.shipstation"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+  - name: "Gorgias"
+    dataset: "dosedaily-raw.gorgias"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+  - name: "Google Analytics"
+    dataset: "dosedaily-raw.analytics_304039106"
+    expected_cadence: "daily"
+    check_table: null
+    check_column: null
+
+# Agent input suggestion chips (§2b)
+agent_chips:
+  - "Why did W19 miss target?"
+  - "Top dunning failure reasons"
+  - "Cohort cancel mix vs last month"
+  - "Pacing to monthly forecast"

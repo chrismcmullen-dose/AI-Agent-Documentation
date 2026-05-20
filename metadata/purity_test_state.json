@@ -1,0 +1,42 @@
+{
+  "Shopify": {
+    "status": "fresh",
+    "checked_at": "2026-05-15T03:09:16.163958+00:00"
+  },
+  "Amazon SP-API": {
+    "status": "watch",
+    "checked_at": "2026-05-15T03:09:16.163963+00:00"
+  },
+  "Skio": {
+    "status": "watch",
+    "checked_at": "2026-05-15T03:09:16.163964+00:00"
+  },
+  "Klaviyo": {
+    "status": "fresh",
+    "checked_at": "2026-05-15T03:09:16.163965+00:00"
+  },
+  "BigQuery (Prod)": {
+    "status": "stale",
+    "checked_at": "2026-05-15T03:09:16.163966+00:00"
+  },
+  "SPINS": {
+    "status": "fresh",
+    "checked_at": "2026-05-15T03:09:16.163967+00:00"
+  },
+  "Triple Whale": {
+    "status": "fresh",
+    "checked_at": "2026-05-15T03:09:16.163968+00:00"
+  },
+  "ShipStation": {
+    "status": "watch",
+    "checked_at": "2026-05-15T03:09:16.163969+00:00"
+  },
+  "Gorgias": {
+    "status": "watch",
+    "checked_at": "2026-05-15T03:09:16.163970+00:00"
+  },
+  "Google Analytics": {
+    "status": "fresh",
+    "checked_at": "2026-05-15T03:09:16.163971+00:00"
+  }
+}

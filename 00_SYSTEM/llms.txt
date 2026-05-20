@@ -1,0 +1,5 @@
+# Ai_Workspace_HQ Map
+- /00_SYSTEM: Orchestrator, Registry, and Builder.
+- /01_CONTEXT: Business Logic and Architecture.
+- /03_WORKING_LAB: Specialist Agents and active project files.
+- /05_MEMORY_&_LOGS: Execution history and changelogs.

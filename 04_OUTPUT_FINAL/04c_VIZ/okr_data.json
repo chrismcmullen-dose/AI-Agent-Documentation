@@ -1,0 +1,1200 @@
+{
+  "extracted_at": "2026-05-15T10:51:52.837075",
+  "summary": {
+    "total": 9,
+    "on-track": 3,
+    "behind": 5,
+    "at-risk": 1
+  },
+  "objectives": [
+    {
+      "platform": "Healthy Aging Platform",
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "key_results_raw": "- Finalize Brand Strategy & cascade to cross functional teams by May 15\n- Launch brand refresh on site   \n- Implement new branded materials across channels\n- Meaningful lift in Brand Health Metrics (NPS, brand equity, share of voice, aided & unaided awareness score, organic search volume) by EOY ",
+      "status": "On Track",
+      "latest_period": "2026-05-11",
+      "latest_last_2_weeks": "- Brand Strategy v1 cascaded to working teams 5/13\n- Updated shipper artwork \n- Liver in-box collateral ready to print\n- Landing page progress \n- Creative Director offer accepted! Starts 6/3\n- Target roller cart v1 artwork \n- Blood Presure channel kickoffs ",
+      "latest_next_2_weeks": "- Website briefing 5/20\n- Landing Page updates (Jurni)\n- Brand x Regulatory weekly working sessions\n- Insights director starting 5/20\n- Consumer insights roadmap \n- Evergreen brand shoot planning & pre pro",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Phase one of website revamp in the works\n- Finalized brand book from Creech within coming weeks\n- Final stages of brand awareness campaign agency selection process",
+          "next_2_weeks": "- Receive finalized brand book from Creech\n- Starting pre-production for new brand assets\n- Suzanne to provide new website timeline\n- Brand awareness campaign on hold until Mike starts"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "- Phase one of website revamp in the works\n- Finalized brand book from Creech within coming weeks\n- Final stages of brand awareness campaign agency selection process",
+          "next_2_weeks": "- Receive finalized brand book from Creech\n- Starting pre-production for new brand assets\n- Suzanne to provide new website timeline\n- Brand awareness campaign on hold until Mike starts"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "- Creech brand book being delivered this week\n- Continuing the make strides on May production for brand assets\n- Bandaid brand PDP updates being designed to hold us over until website launch\n- Brand campaign work paused until Mike starts\n- Brand related hires on pause until Mike starts",
+          "next_2_weeks": "- New website timeline coming this week (can begin briefing copy and design)\n- Finishing PDP designs and structuring test \n- Juice Press collaboration event prep"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "- Updated PDP's in final revisions, in next dev sprint\n- Most brand initiatives paused for Mike",
+          "next_2_weeks": "- Mike starts Monday (Woo!) \n- Website briefing process kicking off next week"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "- Brand team reorged to unlock clearer roles & responsibilities with single owners\n- Brand sprint synthesized macro trends, competitive landscape, consumer tension, brand solution and reasons to believe. \n- Insights Director confirmed: starts May 20\n- Creative Director search underway; final candidates identified (critical path for brand shoot & new assets) ",
+          "next_2_weeks": "- Exec team alignment on Brand Strategy\n- Cascade to cross functional teams \n- Evergreen Brand Shoot June 18\n- Touchpoint audit identified most critical elements (shipper, Target, Website brief, Liver pamphlet, GWP strategy)\n"
+        },
+        {
+          "week_of": "2026-05-11",
+          "last_2_weeks": "- Brand Strategy v1 cascaded to working teams 5/13\n- Updated shipper artwork \n- Liver in-box collateral ready to print\n- Landing page progress \n- Creative Director offer accepted! Starts 6/3\n- Target roller cart v1 artwork \n- Blood Presure channel kickoffs ",
+          "next_2_weeks": "- Website briefing 5/20\n- Landing Page updates (Jurni)\n- Brand x Regulatory weekly working sessions\n- Insights director starting 5/20\n- Consumer insights roadmap \n- Evergreen brand shoot planning & pre pro"
+        }
+      ]
+    },
+    {
+      "platform": null,
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "key_results_raw": "- Spend >$10M/mo at <$225 DTC CAC during 1H\u201926 approaching 2.5x LTV:CAC (Y1 DTC Sub)\n- Ramp monthly new Cholesterol customers from ~3k/mo in Dec to 6k/mo in June while driving CAC from ~$300 down to ~$200",
+      "status": "Behind",
+      "latest_period": "2026-04-27",
+      "latest_last_2_weeks": "- CAC dropped significantly MoM while mainting volume. \n- Increased Meta spend (total of 32%) for more media and creative testing finding some wins with ASC and CASC campaign types\n- TV came in at 25% of spend, lowering almost 50% in spend MoM. Keeping an eye on how it affects halo and performance in other channels\n- Podcast was 15% of mix, with top shows still being Tucker and Dan Bongino",
+      "latest_next_2_weeks": "- Smaller channels will continue to be shut off until there are some video wins\n- Lowering TV spend from 60/40 liver/cholesterol to 70/30 to get us closer to the $200 DTC CAC by June\n- Early data is showing cholesterol LTV around the same as liver, but because of higher DTC CACs, LTV/CAC ratio is a bit low and needs to improve. Avg subscription rate is equal to liver.\n- New cholesterol dossier delivered, providing feedback to push slightly riskier on some claims, should finalize next week and then plan to roll out across ads/LPs/PDP",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Scaled spend to $1.2M in January with CAC declining to $283 vs. $303 in December\n- Cholesterol LTV estimated to be ~10% worse than Liver reflecting a 1x Y1 DTC Sub LTV/CAC \n\n\n",
+          "next_2_weeks": " Focus Meta testing on biomarker-specific hooks\n- Need to test more LP iterations based on VPs in ads and ad unit -> LP cohesion\n- Founder story ads to launch this week"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "\n1. Creative team working on refresh of net new based on consumer insights and new messaging\n2. Article LP still in the works and should be complete by 3/8\n3. 3 new influencers launched - CPAs were lower than evergreen, but still high. CPL was efficient - how is our SMS/email strat for cholesterol leads?",
+          "next_2_weeks": "1. TV spend increasing - 50/50\n2. Test new LP and creative\n3. New podcast drops"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "- New article page went live but without a cart - CPAs were pretty similar to our standard pages which gives me hope on LPs. The page is still not fully fixed and CPAs have crept up\n- Podcasts like Tucker and Dan Bongino are showing much better CPAs than Meta. and these are sub CPAs, which are better for LTV\n- TV spend has increased - While CPAs in the MMM still look strong, there is definitely spillover to Amazon and hopefully retention",
+          "next_2_weeks": "- Net new creative for Meta should be coming in this week\n- New landing page platform Jurni is currently getting onboarded, which will allow us to be much faster with LP testing\n-Re-signing with Tucker\n- New influencers launching"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "- Mads notes: BIG strides on cholesterol regulatory front this week (thank you Isadora!!!). \n- \u201cPills\u201d and \u201chigh cholesterol\u201d approved\n- Working on postmenopause/cholesterol test \n\n- Saw the most new customers yet but that did come at the expense of CAC due to testing\n- Podcast still performing best with Tucker and Dan Bongino being our top shows, then TV, YouTube, Applovin (more retargeting), Meta\n- Increase in TV spend put pressure on CAC (increases in Amazon and retail?)\n",
+          "next_2_weeks": "- Implementing new language into cholesterol creative\n\n- Puling back on TV spend this month - still higher than our norm, but trying to find the sweet spot\n- Launched some ads in legacy ASC in meta which is showing better performance but also hitting less net new\n- Commited to 2x/mo with Dan Bongino, renewed Tucker, & testing 11 new shows for April\n- Planning a YouTube TV incrementality test once our current ones finish in a few week"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- Started to cut the fat across all channels in order to bring down CAC. In the past few days we have been hitting close to our $225 goal with all in spend (this includes LTV testing)\n- Paused Applovin, Pinterest, TikTok, Snapchat, Twitter until stronger creative is made and more winners found",
+          "next_2_weeks": "- Launching new messaging across digital to get more problem/solution focused and help the algo find better audiences\n- Ramping up on Podcast shows. This channel is bringing in the highest sub rate and therefore high LTV cohorts"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "- CAC dropped significantly MoM while mainting volume. \n- Increased Meta spend (total of 32%) for more media and creative testing finding some wins with ASC and CASC campaign types\n- TV came in at 25% of spend, lowering almost 50% in spend MoM. Keeping an eye on how it affects halo and performance in other channels\n- Podcast was 15% of mix, with top shows still being Tucker and Dan Bongino",
+          "next_2_weeks": "- Smaller channels will continue to be shut off until there are some video wins\n- Lowering TV spend from 60/40 liver/cholesterol to 70/30 to get us closer to the $200 DTC CAC by June\n- Early data is showing cholesterol LTV around the same as liver, but because of higher DTC CACs, LTV/CAC ratio is a bit low and needs to improve. Avg subscription rate is equal to liver.\n- New cholesterol dossier delivered, providing feedback to push slightly riskier on some claims, should finalize next week and then plan to roll out across ads/LPs/PDP"
+        }
+      ]
+    },
+    {
+      "platform": null,
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "key_results_raw": "- Complete BP clinical\n- Complete claims document\n- Launch Blood Pressure by [5/31-->6/29-->8/10}\n",
+      "status": "Behind",
+      "latest_period": "2026-04-27",
+      "latest_last_2_weeks": "\n- Regrouped on timeline for launch 8/10 \n*Caveat that website redesign/brand overhaul timeline might affect this, still pending*\n- Finalized and ordered insert cards \n- Finalized sleeves\n- Clinical study samples arrived last Monday --> on track so far!",
+      "latest_next_2_weeks": "-Channel strategy/kickoff calls next week\n-Launch channel plans finalized with leadership, briefs starting\n-Message testing wraps up\n-Sleeves ordered\n- Regulatory Affairs Manager - Jackie start date 5/6",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "1. Label SFP initiated with third party\n2. Reviewed BP Dossier with Legal\n3. Dose for Blood Pressure\u00ae Claims Summary - ready for hand off to Marketing\n4. 4wk study has been submitted to the ethical commitee, samples ready to ship to India",
+          "next_2_weeks": "1. Update dossier with additional studies. \n2. 4 wk study more finalized timeline next week\n3. Marketing to compile copy for label, start initial work on label master/draft\n4. Continue: Label SFP assessment by third party"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "1. Marketing finalized label copy\n2. Label Master (2oz and 16oz) finalized (minus SFP) for artwork creation\n3. Samples sent to Eurofins for SFP analysis\n4. New goal: Safe to take while pregnant/nursing\n5. BP Consumer Insights Vendor contract signed",
+          "next_2_weeks": "1. Creative to complete artwork for 2oz and 16oz (minus SFP)\n2. SFP from Eurofins expected\n3. Blood Pressure Claims Team Meeting + channel leads will start putting together launch plans\n4. BP Consumer Insights Kickoff + Customer Interviews"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "1. Creative to completed artwork for 2oz and 16oz (minus SFP)\n2. SFP - Have not received from Eurofins\n3. Clinical study - 4-wks delayed due to shipment delay. \n4. Messaging/Claims call with all channel leads\n5. Consumer Insights customer calls \n6. Channel leads are starting their launch plans/strategy for the DTC launch",
+          "next_2_weeks": "1. Submit formula to Legal for tox assessent on \"Safe to take while pregnant/nursing\"\n2. Consumer Insights call on Wednesday\n3. Channel plans and all briefs will be finalized so execution on assets can start\n4. Blood Sugar - Formula, decisions (base formula is decided, botanical blends are in process of being reviewed/cost)"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "RA \n* BP SFP --> Working through the process, no update yet. Should have more input next week. \n\nMarketing\n* Channel plans--> Call moved to next week so Mike can join. \n* Insert card--> RA finalized, pending Mike's review to finalize for MKT. ",
+          "next_2_weeks": "RA \n* BP SFP finalized \n\nMarketing\n* BP Sleeve finalized\n* Insert card finalized\n* Channel plans and briefs finalized "
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "RA/Science\nRA: \n1. SFP is with creative to add to label. \n2. Jackie, Regulatory Affairs Manager, start date 5/4. \n\n\nMarketing\n\u2022 Started work on messaging testing thru consumer insights\n\u2022 Paused work due to delays in clinical study timeline and Mike joining the team",
+          "next_2_weeks": "RA/Science\nScience: \nDr. Patel is flying to India to produce clinical study samples there and start the clinical by EOM. \nRA: Finalize BP label 2oz and 16oz. \n\n\n\nMarketing\n\u2022 Christina, Mike and Amanda regrouping on Marketing timeline today to finalize a launch date based on new timeline of having clinical study data back 7/15\n\u2022 Continue work on message testing thru consumer insights\n\u2022 Picking back up channel plan calls WO 4/27 and finalizing launch strategy"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "\n- Regrouped on timeline for launch 8/10 \n*Caveat that website redesign/brand overhaul timeline might affect this, still pending*\n- Finalized and ordered insert cards \n- Finalized sleeves\n- Clinical study samples arrived last Monday --> on track so far!",
+          "next_2_weeks": "-Channel strategy/kickoff calls next week\n-Launch channel plans finalized with leadership, briefs starting\n-Message testing wraps up\n-Sleeves ordered\n- Regulatory Affairs Manager - Jackie start date 5/6"
+        }
+      ]
+    },
+    {
+      "platform": "Science Function",
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "key_results_raw": "- Publish 3 more clinical trials\n- Establish 4+ science partnerships\n- Develop allopathic medical advisory board (with 8+ members)\n- Onboard 20+ KOLS\n- Finalise working Blood Sugar Formulation and study",
+      "status": "At Risk",
+      "latest_period": "2026-05-11",
+      "latest_last_2_weeks": "No update provided this cycle",
+      "latest_next_2_weeks": "- finalize SAB members\n- Align on PRO Study PRD and partner",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Confirmed journey for DFC study publication and authors\n- Submitted publication on DFYL (Unhealthy Pop)",
+          "next_2_weeks": "- Need to begin manuscript writing on DFYL 1 shot\n- Need to create strategy for clinical studies, science partnerships, KOLs and science advisory board"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "1. Finalised DFC manuscript with third-party authors\n2. Finalised formatting / comments for DFYL Unhealthy Population Study (should be published online in next few weeks)\n3. Signed consulting agreements with Science consultants under Guru (Sudipta and Jeanne)\n4. Conducted high level NPD review (aligned on Dose for Blood Sugar)",
+          "next_2_weeks": "1. Submit DFC manuscript to journal for publication\n2. Kick of Science documentation and audit (Jeanne Liang)\n3. Onboard Sudipta (other science affairs, i.e. protocol design w/ Dr. Patel)\n4. Kick off Dose for Blood Sugar consumer insights (ahead of trial design)\n5. Create strategy / timeline for cell cultures study\n6. Continue recruitment for VP of Science"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "1. Published addition clinical study (30 person Unhealthy population study) in Frontiers \n2. Cholesterol manuscript submitted in Journal of Dietary Supplements\n3. Began writing of 120 person Unhealthy Liver study\n4. Commenced interviews with Heidrick for VP of Science\n5. Began numerous workstreams with consultants (Dossier review, document review); onboarded prince",
+          "next_2_weeks": "1. Finalised writing of Large Liver unhealthy pop study \n2. Liaise with authors for journal selection \n3. Continue VP Science interviews\n4. Continue Dossier / Documentation reviews with consultants\n5. Commense Animal/Cell cultures study design\n6. Blood Sugar Insights"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "* Blood Sugar -->Paused for Mike's input\n* Third-party helping us with dossiers\n* RA hire (Regulatory Affairs Manager), last stages of process\n- Continued with VP Science recruitment ",
+          "next_2_weeks": "- Continuing to build out science function documentation (CARSE dossiers, SOPs, science storytelling documents)\n- Should have outcome on Cholesterol 2 shot study paper publishing\n- Should have 1 shot liver study manuscript writing complete (journal for that has been selected) \n"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- Finished manuscript draft of DFYL 1 shot study\n- Re-aligned recruiting pipeline; obtained solid candidates for Clin + Med Affairs background\n- Started documenting key science details and some initial science strategy ",
+          "next_2_weeks": "- Submitting 1 shot study manuscript to selected journal\n- Kicking off cell cultures and synergy study"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "- Submitted Liver 1 shot study for publication\n- DDW publication with Dr. Patel presenting\n- Main focus on recruiting; Vasu/Brooke/Libby meeting key candidates this week\n- Internal Science deck + documentation ongoing",
+          "next_2_weeks": "- SAB: Negotiate contracts with initial SAB members"
+        },
+        {
+          "week_of": "2026-05-11",
+          "last_2_weeks": "",
+          "next_2_weeks": "- finalize SAB members\n- Align on PRO Study PRD and partner"
+        }
+      ]
+    },
+    {
+      "platform": "Customer Journey",
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "key_results_raw": "- Improve M3 DTC subscription retention from 38% to 44% by 6/30",
+      "status": "Behind",
+      "latest_period": "2026-04-27",
+      "latest_last_2_weeks": "- Finalised pamphlet\n- Finalised Pause campaign\n- Winback 2/3 and annual campaign development ongoing\n- Launched RFM v2 \n- Para dev ongoing\n- Acquisition + Retention project ongoing\n- 30-Day product post-purchase experience finalised\n- Commitment plan disclaimer",
+      "latest_next_2_weeks": "- Review last 2 month retention results & levers\n- Analyse results Tapp VS Typeforms\n'- Launch pause and annual campaign\n- Launch v3 RFM\n- Launch winback 2/3\n- Complete customer portal design (and launch?)\n- Receive Creative Launch data\n- Receive initial read/results from loyalty gifting test\n- Launching 30 day test\n- Cancellation prevention progress",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Launched winback strategy for Liver\n- Launched new onboarding for Liver\n- Launched FB Community \n- Launched Tapp experience",
+          "next_2_weeks": "- Finalise 30 day test plan\n- Launch new Cholesterol Onboarding\n- Launch Loyalty merch"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "1. Finalised RFM model, segmentation and initial test offers\n2. Completed loyalty sourcing and orders for test; aligned with Supply and Ops\n3. Implemented TAPP v.1 experience",
+          "next_2_weeks": "1. Need to implement RFM offer tests\n2. Need to finalise 30 day bottle PRD, planning and test design\n3. Need to launch Onboarding Calling initiative (awaiting consent button currently in Dev queue)\n4. Need to implement TAPP v.2 experience\n5. Data deep-dive & review on February performance and Skio migration"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "1. Conducted deep dive into subscription management trends (frequency, pause, skip, delay)\n2. Built out new dashboard views from Skio \n3. Launched reactivation campaign with Zaymo\n4. RFM strategy launch blocked by data issue in CDP \n5. Conducted 10+ consumer insights calls on Frequency Change \n6. Rounding out planning for 30 day test",
+          "next_2_weeks": "1. Launch RFM \n2. Conduct product marketing review / initiative on product overstock + product education (>1 shot consumption a day + consistency)\n3. Launch Tapp v.2 (more days and content added)\n4. Launch habit tracker magnets \n5. Conduct loyalty gifting test"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "- Saw improved retention results from new Onboarding \n- Launched loyalty gifting test\n- Launched majority of RFM emails\n- Set up new dashboards (RFM historicals, waterfall bridges, new Skio subscription dashboards)\n- Onboarded new consultant for Onboarding call test\n- Cancellation flow review (analysis with Skio) ",
+          "next_2_weeks": "- Retention team meeting in Miami for onsite for Q2 strategy\n- Evaluate connection between acquisition & retention\n- Initiate RFM strategy (full customer base)\n- Complete PRDs for major Q2 initiatives \n- Evaluate loyalty platform (Tapp)\n- Review Loyalty gift testing data\n- Review RFM data\n- Finalise 20oz (30 day serving) test details\n- Onboarding call test beginning\n- New Pamphlets for box brief\n- Complete Cancellation PRD (videos etc.) "
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- Hosted retention onsite with team and CS\n- RFM strategy in place\n- Connecting acquisition with LTV\n- Received first cut of data from RFM emails\n- Launched loyalty gifting test\n- Tapp improvements\n- First bloodwork meeting with Choose health",
+          "next_2_weeks": "- Launching minimum cycle commitment annual campaign emails & paused subscribers campaign \n- Finalising pamphlet with more detailed usage guidance\n- Winback M2/3\n- Cancellation prevention optimisation\n- Launch offer tests (annual, RFM)\n- Blood Pressure kick-off\n- Master offers doc\n- Tapp results analysis"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "- Finalised pamphlet\n- Finalised Pause campaign\n- Winback 2/3 and annual campaign development ongoing\n- Launched RFM v2 \n- Para dev ongoing\n- Acquisition + Retention project ongoing\n- 30-Day product post-purchase experience finalised\n- Commitment plan disclaimer",
+          "next_2_weeks": "- Review last 2 month retention results & levers\n- Analyse results Tapp VS Typeforms\n'- Launch pause and annual campaign\n- Launch v3 RFM\n- Launch winback 2/3\n- Complete customer portal design (and launch?)\n- Receive Creative Launch data\n- Receive initial read/results from loyalty gifting test\n- Launching 30 day test\n- Cancellation prevention progress"
+        }
+      ]
+    },
+    {
+      "platform": null,
+      "function": "Supply Chain",
+      "objective": "Re-engineer lines and packaging to support new customer/retention initiatives",
+      "lead": "Abid / Salim",
+      "key_results_raw": "- Set up 3-5 new packing lines to support customer journey boxing\n- Introduce packaging/fulfilment solution to support loyalty gifting",
+      "status": "On Track",
+      "latest_period": "2026-04-13",
+      "latest_last_2_weeks": "- Supported retention loyalty gifting test ",
+      "latest_next_2_weeks": "- Supporting retention on pamphlet initiative",
+      "commentary_history": [
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "1. Commensed new box design\n2. Packing of physical items",
+          "next_2_weeks": "1. Will send items in next few weeks\n2. Finalise larger box design"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- Supported retention loyalty gifting test ",
+          "next_2_weeks": "- Supporting retention on pamphlet initiative"
+        }
+      ]
+    },
+    {
+      "platform": "Channel Expansion",
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "key_results_raw": "- Contact all 2,893 IQVIA Clinics 4+ times\n- Contact [2.5k] GIs/Hepatologists and achieve [20%] sample acceptance rate\n- 9 trade shows attended with over 2k meaningful leads\n- Launch HCP site by 3/1",
+      "status": "On Track",
+      "latest_period": "2026-05-11",
+      "latest_last_2_weeks": "- DDW: Abstract presented and published, 141 leads collected and initial follow up completed, hosted first Dose Social\n- 3 KOLs ready to sign contracts, waiting on legal for final contract draft\n- 81 HCPs signed up for HCP Accounts and 34 ordering samples - team focused on pull through\n- Working with Retention team to pull through patient sample requests (xx sample Requests)\n\n \nAdditional Notes: \n- 9388 IQVIA Clinics sales activitives made YTD (contact made 2543xs with IQVIA clinics and 1283 accounts  or 44% of the IQVIA Accounts) and sample acceptance rate of 20.8% (Total of 513 clinc samples sent)\n- 127 Inservices Complete\n- 7 Tradeshows attended with 603 leads\n",
+      "latest_next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 150 total inservices\n- Next Tradeshow is GHAAP Regional in TX\n\n \nAdditional Notes: \n- Execute initial KOL contracts and finalize SAB members\n- train clinical nutritionist on sample folloe-up\n- Sales continuing to work the total office call to pull through patient samples\n",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Contacted 2547 of IQVIA Clinics YTD with 10% sample acceptance rate (201 samples sent)\n- Inserviced 18 GIs/Hepatologists\n- Attended 1 tradeshow with 20 leads \n- On track to launch HCP website 2/18",
+          "next_2_weeks": "- Contact an additional 1000 IQVIA Clinics and push sample acceptance rate up to 13.6% (send total of 400 samples) \n- Inservice 40 GIs/Hepatologists\n- Attend 2 more tradeshows with goal of 200 leads \n- Launch HCP website 2/18                                                                      Additional Notes: Doximity marketing and Trusted survey both kicked off"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "- 3682 IQVIA Clinics called upon YTD (contact made with 621) and sample acceptance rate of 32.2% (total of 285 samples sent)\n- Inserviced 43 GIs/Hepatologists (22 IQVIA Providers)\n- 3 tradeshows attended with 124 leads\n- HCP website launched on 2/19 - but continuing to make post launch updates ",
+          "next_2_weeks": "- Make an additional 1000 IQVIA Clinic outreach calls and keep sample acceptance rate above 30% (send total of 400 samples) \n- Inservice a total of 65 GIs/Hepatologists\n- Attend 1 tradeshow with 100 leads\n- Continue to optimize ForClinicians website \nAdditional Notes: Emory KOL Dinner planned in ATL for 3/15, Ben following up on research KOL at Helen DeVos, Hiring for additional sellers, medical maketer and field sales in progress\n"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "- 4648 IQVIA Clinics called upon YTD (contact made with 980 times with 666 clinics or 23% of the IQVIA Accounts) and sample acceptance rate of 26.2% (Total of 355 samples sent)\n- Inserviced 61 GIs/Hepatologists (34 IQVIA Providers)\n- 4 tradeshows attended with 150 leads\n- HCP website launched with post-launch optimations in progress and website announcement email sent",
+          "next_2_weeks": "- Make an additional 1000 IQVIA Clinic outreach calls and get sample acceptance rate back above 30% (send total of 420 samples) \n- Inservice 85 GIs/Hepatologists\n- Next Tradeshow is A4M Spring Congress, April 10\n- Continue to optimize HCP website and start to drive traffic to the site w/ doximity campaign launch by 3/26, sales team activity, tradeshows and email campaign"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "- 6391 IQVIA Clinics called upon YTD (contact made with 1505 time with IQVIA clinics and 911 accounts  or 31% of the IQVIA Accounts) and sample acceptance rate of 24.1% (Total of 392 clinc samples sent)\n- Inserviced 77 GI/Hepatologists \n- 4 Tradeshows attended with 150 leads\n- HCP site launch complete\n\nAdditional Updates: \n- Doximity Launch complete with 7907 light engagements and 304 deep engagements since launch on 3/26\n- 6 KOLs in pipeline for varying partnerships including speaking, research and SAB\n- 132 direct patient samples sent\n",
+          "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and get sample acceptance rate back above 30% (send total of 435 samples) \n- Inservice 95 GIs/Hepatologists\n- Next Tradeshow is A4M Spring Congress, April 10\n\nAdditional Notes: \n- working to get new ISR up and running in next 2 weeks\n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging\n- prep for DDW 2026 - poster, GI networking event and booth assets"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- 7394 IQVIA Clinics calls made YTD (contact made 1900xs with IQVIA clinics and 1066 accounts  or 37% of the IQVIA Accounts) and sample acceptance rate of 22.5% (Total of 427 clinc samples sent)\n- 94 Inservices Complete\n- 5 Tradeshows attended with 450 leads\n- HCP site launch complete\n\nAdditional Updates: \n- Trusted by Gastroenterologists claim won\n- Abstract accepted to the FNCE Conference\n- Research conversations with Marshall University and Helen DeVos/Michigan State in progress\n- Doximity Launch complete with 17994 light engagements and 647 deep engagements since launch on 3/26\n\n",
+          "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 110 total inservices\n- Next Tradeshow is DDW: May 2-5 - that will include a netowrking event and poster presentation\n\nAdditional Notes: \n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging\n"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "Updates: \n- Digestive Disease Week (DDW) this weekend!: Booth, Poster and Networkign Event\n- Sales Training to tighten pull-through\n- Met with Legal again this week and finalizing KOL contracting\n- Medical Marketer starting 5/20 - focuse on building out the HCP Journey with focus on email to start\n\n- 8562 IQVIA Clinics sales activitives made YTD (contact made 2313xs with IQVIA clinics and 1204 accounts  or 41% of the IQVIA Accounts) and sample acceptance rate of 20.8% (Total of 427 clinc samples sent)\n- 127 Inservices Complete\n- 5 Tradeshows attended with 450 leads\n- HCP site launch complete\n\n",
+          "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 150 total inservices\n- Next Tradeshow is GHAAP Regional in LA\n\n \nAdditional Notes: \n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- Sales working the total office call\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging"
+        },
+        {
+          "week_of": "2026-05-11",
+          "last_2_weeks": "- DDW: Abstract presented and published, 141 leads collected and initial follow up completed, hosted first Dose Social\n- 3 KOLs ready to sign contracts, waiting on legal for final contract draft\n- 81 HCPs signed up for HCP Accounts and 34 ordering samples - team focused on pull through\n- Working with Retention team to pull through patient sample requests (xx sample Requests)\n\n \nAdditional Notes: \n- 9388 IQVIA Clinics sales activitives made YTD (contact made 2543xs with IQVIA clinics and 1283 accounts  or 44% of the IQVIA Accounts) and sample acceptance rate of 20.8% (Total of 513 clinc samples sent)\n- 127 Inservices Complete\n- 7 Tradeshows attended with 603 leads\n",
+          "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 150 total inservices\n- Next Tradeshow is GHAAP Regional in TX\n\n \nAdditional Notes: \n- Execute initial KOL contracts and finalize SAB members\n- train clinical nutritionist on sample folloe-up\n- Sales continuing to work the total office call to pull through patient samples\n"
+        }
+      ]
+    },
+    {
+      "platform": null,
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "key_results_raw": "- 2X retail revenue to ~$12M for 1H\u201926",
+      "status": "Behind",
+      "latest_period": "2026-04-27",
+      "latest_last_2_weeks": "Target\n* waiting on payment terms\n* Launch tower planning\n* Supply chain planning\n* Printed bottles - plan needs careful management\n* Submission of April BP launch\n\nSprouts\n* Q3 locked - On secondary display July - November!\n\nPackaging\n* Locked in structual packaging and design improvements on the 12pk, will improve bottle safety, packaging efficiency and deisgn \n\nHy-vee\n* Escalated our concerns and set a 4 week turnaround expectation- ",
+      "latest_next_2_weeks": "Target\n* Rnd 1 designs of tower\n* Setup of EDI\n* Mock PO\n* Resolution season submission\n* Online plan and Roundel activation\n\nSprouts\n* May Endcap goes live\n\nVS\n* May Endcap goes live\n\nWegmans\n* New SKUs launch",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Received first Hy-Vee PO, appointed a broker with merch agency to support launch.\n- Shipper designs confirmed\n- Confirmed Chol 16oz launch in: HEB, United, VS and Wegmans\n- Fresh Thyme Demo's completed\n- Sprouts Jan perfromance +112% YoY $785/S/W (new record!)",
+          "next_2_weeks": "- Negotiate launch plan with Target\n- Confirm launch timing of Chol 16oz in Wegmans and HEB\n- Order 200 shippers\n- Confirm Q2 display plan with Sprouts"
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "- Confirmed Q2 displays in Sprouts, Apr Crate Stack, May Endcap, June 2oz barrells.\n- Confirmed 16oz Chol launch in HEB from May, and Wegmans in Apr.\n- Continued Target negotiations, started supplier induction paperwork, submitted for Endcap space for launch, started POS endcap support packagae design work.\n- Booked Demos with Sprouts for Apr event.\n- Presented to 150 HEB store managers and seeing instant reaction on increased displays",
+          "next_2_weeks": "- Continue Target negotiations drilling deeper into detail, leveraging exclusivity for max display launch plan and keeping trade spend to a minimum\n- Order shippers for HEB, Sprouts, TFM, Wegmans\n- VS 16oz Chol Launch\n- VS brand summit"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "- Target negotiations continue to progess, anticipating conclusion by 1st week of April.\n- Modus onboarding  to support greater forecasting accuracy and enhanced trade management\n- Lindsey Goodwin onboarding 3/16\n- Launched into Hy-Vee - pricing needs review\n- Reviewing UNFI business and meeting with alternative Distros to have greater control of our velocity narrative\n- Sprouts Q2 plan finalized with 1 end cap and 2 crate stacks\n- Packaging review underway",
+          "next_2_weeks": "- Review Target deal with Exec\n- Continue work on getting shipper program live with key retail partners\n- Reforecast using Modus\n- Pitch to Whole Foods and manage them on a 2027 critical path\n- Continue to progress packaging changes"
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "- Target deal next steps:\n* Payment Terms\n* Signage Costs\n* Marketing Plan\n* Supply Chain ramp up\n* Final visibility plan\n\n- Fixing KeHe availability\n\n- Sprouts 80% agreed\n\n- Whole Foods kick-off\n\n- Vitamin Shoppe Brand Summit\n\n- Lindsey Onboarding\n\n- Modus Onboarding",
+          "next_2_weeks": "- Close Target Deal\n- Submit 3+9 forecast via Modus\n- Continue with packaging upgrades program\n- Kick Off Target Marketing Program\n- Build Target Supply Chain Program"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "- Landed Target\n* Outstanding item is payment terms\n* 3x Endcaps, 2x Roller Towers\n* 8 lines - Brand Block Merchandising\n- KeHE march stock issue rectified\n- Onboarded Modus\n- Kicked off Target Marketing Program\n- Shared Supply Chain Forecasts ",
+          "next_2_weeks": "- Move into Execution Phase on Target (Aug 28)\n* New Vendor Setup\n* New Line Setup\n* Agree Production and Packing Plan\n* Agree launch tower signage and hand over to design\n\n- Close Q3 Trade Plan with Sprouts\n- Improve implementation at Hy-vee\n- Retail attribution model v1."
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "Target\n* waiting on payment terms\n* Launch tower planning\n* Supply chain planning\n* Printed bottles - plan needs careful management\n* Submission of April BP launch\n\nSprouts\n* Q3 locked - On secondary display July - November!\n\nPackaging\n* Locked in structual packaging and design improvements on the 12pk, will improve bottle safety, packaging efficiency and deisgn \n\nHy-vee\n* Escalated our concerns and set a 4 week turnaround expectation- ",
+          "next_2_weeks": "Target\n* Rnd 1 designs of tower\n* Setup of EDI\n* Mock PO\n* Resolution season submission\n* Online plan and Roundel activation\n\nSprouts\n* May Endcap goes live\n\nVS\n* May Endcap goes live\n\nWegmans\n* New SKUs launch"
+        }
+      ]
+    },
+    {
+      "platform": "JV",
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "key_results_raw": "- First production run by Feb 15\n- Improve gross margins by 100bps by 6/30 through targeted cost savings\n- Set up supply chain to support retention improvement initiatives including setting up of additional lines (e.g. for shot glass removal, gifting, implementing 30ct, new packaging etc.)",
+      "status": "Behind",
+      "latest_period": "2026-04-27",
+      "latest_last_2_weeks": "Two Trials with Active conducted, Taste profile is still different\nProblem faced with Equipments , being addressed\n90% of gift item shipped, except magnet and travel case\nNew 3 pack, 6 pack and 24 pack design being finalized. \n20 Oz 25K bottles produced and partly packed\n2 oz painted bottle trial conducted - issue of Turmeric stain\n",
+      "latest_next_2_weeks": "Modify equipment and run pilot\nContinue Pushing County for Permit \nFinalize 3 pack and 24 pack design and price. Release PO\nDrop test 6 Pack boxes\n",
+      "commentary_history": [
+        {
+          "week_of": "2026-02-16",
+          "last_2_weeks": "- Trial delayed due to wiring and plumbing issue. Trial expected this week                                                                                                            -Saving of 1.6 M/annum in the bag,  - 800 k expected by next month                                                                                         - Waiting for design for box and gift details to work on the new line and packaging ",
+          "next_2_weeks": "-  Conduct trial and address issues during trial                       -  Prepare for Pilot production                                                 - Complete the trial of new sleeves and get samples of 16 oz local bottles                                                                                - Design the box for retention and plan layout "
+        },
+        {
+          "week_of": "2026-03-02",
+          "last_2_weeks": "- Trial delayed again as we found major leakage in tanks.         -16 Oz Sleeve trial conducted , color issues being addressed                                                                                         -20 Oz Bottles being procured & sleeves dieline in place                                                                - Waiting for samples to create a concept of box ",
+          "next_2_weeks": "- Replace the tanks with new tanks                                     - Conduct Trials using CIP tank                                               - Trial of  Second set of 16 Oz sleeves for trial from new vendor                                                                     - Design of 20 Oz box and Rentention box"
+        },
+        {
+          "week_of": "2026-03-16",
+          "last_2_weeks": "- Work out way around the tanks with CIP and RO tank.  Piping and control completed                                                       -Order placed for new tanks                                                                                                                            -20 Oz sleeve design complete, samples expected this week.                                                                 -20 Oz box design frozen, waiting for quote                                                                                        - Gift Items received for rentention",
+          "next_2_weeks": "- CIP of system and Trial run                                                                                   - Order box and Sleeves for 20 OZ                                           -Packaging and shipping of first retention gifts "
+        },
+        {
+          "week_of": "2026-03-30",
+          "last_2_weeks": "Boiler Fired up- Steam generation & testing succesful \nCIP completed\nPreparation for trial being done\n20 Oz Sleeves received & Boxes ordered\nAll gift item except magnet packed, Gift items being shipped from 4/2\n",
+          "next_2_weeks": "Conduct Trial with small batch and then ramp up\nPrepare for Pilot run \nPush County for Permit \nPack Magnet and ship the gift items\nProduce 15k - 20 OZ bottles and Pack"
+        },
+        {
+          "week_of": "2026-04-13",
+          "last_2_weeks": "Trial of line without active succesful \nPreparation for further trial and Pilot\nNew Warehouse lease signed\nAll gift item except magnet being shipped\nNew box fully cardboard design for 3 Pack identified, negotiating on price\n",
+          "next_2_weeks": "Conduct Trial with active and run Pilot\nContinue Pushing County for Permit \nProduce and Pack 20 Oz bottles\nTrial of painted 2 oz bottles \nNew warehouse rack finalization"
+        },
+        {
+          "week_of": "2026-04-27",
+          "last_2_weeks": "Two Trials with Active conducted, Taste profile is still different\nProblem faced with Equipments , being addressed\n90% of gift item shipped, except magnet and travel case\nNew 3 pack, 6 pack and 24 pack design being finalized. \n20 Oz 25K bottles produced and partly packed\n2 oz painted bottle trial conducted - issue of Turmeric stain\n",
+          "next_2_weeks": "Modify equipment and run pilot\nContinue Pushing County for Permit \nFinalize 3 pack and 24 pack design and price. Release PO\nDrop test 6 Pack boxes\n"
+        }
+      ]
+    }
+  ],
+  "key_results": [
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Brand refresh live on site",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "New branded materials across channels",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "NPS Score",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Brand Equity Score",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Share of Voice (%)",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Aided Awareness (%)",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Unaided Awareness (%)",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "owner": "Madeline",
+      "key_result": "Organic Search Volume",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "owner": "Ari / Madeline",
+      "key_result": "Monthly DTC Spend",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "owner": "Ari / Madeline",
+      "key_result": "DTC CAC",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "owner": "Ari / Madeline",
+      "key_result": "LTV:CAC Ratio (Y1 DTC Sub)",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "owner": "Ari / Madeline",
+      "key_result": "Monthly New Cholesterol Customers",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "owner": "Ari / Madeline",
+      "key_result": "Cholesterol CAC",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "owner": "Guru / Isadora / Christina",
+      "key_result": "BP Clinical Complete",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "owner": "Guru / Isadora / Christina",
+      "key_result": "Claims Document Complete",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "owner": "Guru / Isadora / Christina",
+      "key_result": "Blood Pressure SKU Launched",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "owner": "Guru / Isadora / Christina",
+      "key_result": "Blood Sugar Formulation & Study Finalized",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "owner": "Guru / Vasu",
+      "key_result": "Clinical Trials Published",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "owner": "Guru / Vasu",
+      "key_result": "Science Partnerships Established",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "owner": "Guru / Vasu",
+      "key_result": "Medical Advisory Board Members",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "owner": "Guru / Vasu",
+      "key_result": "KOLs Onboarded",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "owner": "Thomas / Libby",
+      "key_result": "M3 DTC Subscription Retention",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Re-engineer lines and packaging to support new customer/retention initiatives",
+      "owner": "Abid / Salim",
+      "key_result": "New Packing Lines Set Up",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Re-engineer lines and packaging to support new customer/retention initiatives",
+      "owner": "Abid / Salim",
+      "key_result": "Loyalty Gifting Packaging/Fulfilment Solution Live",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "IQVIA Clinic Contacts (4+ touches)",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "GIs/Hepatologists Contacted",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "GI/Hepatologist Sample Acceptance Rate",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "Trade Shows Attended",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "Meaningful Trade Show Leads",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose's HCP network for clinical credibility & professional endorsement",
+      "owner": "Alix",
+      "key_result": "HCP Site Launched",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "owner": "Johnny",
+      "key_result": "1H'26 Retail Revenue",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Supply Chain (JV)",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "owner": "Abid / Salim",
+      "key_result": "First Production Run",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Supply Chain (JV)",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "owner": "Abid / Salim",
+      "key_result": "Gross Margin Improvement",
+      "type": "Milestone",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    },
+    {
+      "function": "Supply Chain (JV)",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "owner": "Abid / Salim",
+      "key_result": "Retention Support Supply Chain Set Up",
+      "type": "Quantitative",
+      "target": null,
+      "current_value": null,
+      "status": "N/A"
+    }
+  ],
+  "long_form_log": [
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Phase one of website revamp in the works\n- Finalized brand book from Creech within coming weeks\n- Final stages of brand awareness campaign agency selection process",
+      "next_2_weeks": "- Receive finalized brand book from Creech\n- Starting pre-production for new brand assets\n- Suzanne to provide new website timeline\n- Brand awareness campaign on hold until Mike starts"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "- Phase one of website revamp in the works\n- Finalized brand book from Creech within coming weeks\n- Final stages of brand awareness campaign agency selection process",
+      "next_2_weeks": "- Receive finalized brand book from Creech\n- Starting pre-production for new brand assets\n- Suzanne to provide new website timeline\n- Brand awareness campaign on hold until Mike starts"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "- Creech brand book being delivered this week\n- Continuing the make strides on May production for brand assets\n- Bandaid brand PDP updates being designed to hold us over until website launch\n- Brand campaign work paused until Mike starts\n- Brand related hires on pause until Mike starts",
+      "next_2_weeks": "- New website timeline coming this week (can begin briefing copy and design)\n- Finishing PDP designs and structuring test \n- Juice Press collaboration event prep"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "- Updated PDP's in final revisions, in next dev sprint\n- Most brand initiatives paused for Mike",
+      "next_2_weeks": "- Mike starts Monday (Woo!) \n- Website briefing process kicking off next week"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "- Brand team reorged to unlock clearer roles & responsibilities with single owners\n- Brand sprint synthesized macro trends, competitive landscape, consumer tension, brand solution and reasons to believe. \n- Insights Director confirmed: starts May 20\n- Creative Director search underway; final candidates identified (critical path for brand shoot & new assets) ",
+      "next_2_weeks": "- Exec team alignment on Brand Strategy\n- Cascade to cross functional teams \n- Evergreen Brand Shoot June 18\n- Touchpoint audit identified most critical elements (shipper, Target, Website brief, Liver pamphlet, GWP strategy)\n"
+    },
+    {
+      "function": "Brand",
+      "objective": "Introduce Dose brand evolution to support scaling omnichannel growth",
+      "lead": "Mike",
+      "status": "On Track",
+      "period_start": "2026-05-11",
+      "last_2_weeks": "- Brand Strategy v1 cascaded to working teams 5/13\n- Updated shipper artwork \n- Liver in-box collateral ready to print\n- Landing page progress \n- Creative Director offer accepted! Starts 6/3\n- Target roller cart v1 artwork \n- Blood Presure channel kickoffs ",
+      "next_2_weeks": "- Website briefing 5/20\n- Landing Page updates (Jurni)\n- Brand x Regulatory weekly working sessions\n- Insights director starting 5/20\n- Consumer insights roadmap \n- Evergreen brand shoot planning & pre pro"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Scaled spend to $1.2M in January with CAC declining to $283 vs. $303 in December\n- Cholesterol LTV estimated to be ~10% worse than Liver reflecting a 1x Y1 DTC Sub LTV/CAC \n\n\n",
+      "next_2_weeks": " Focus Meta testing on biomarker-specific hooks\n- Need to test more LP iterations based on VPs in ads and ad unit -> LP cohesion\n- Founder story ads to launch this week"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "\n1. Creative team working on refresh of net new based on consumer insights and new messaging\n2. Article LP still in the works and should be complete by 3/8\n3. 3 new influencers launched - CPAs were lower than evergreen, but still high. CPL was efficient - how is our SMS/email strat for cholesterol leads?",
+      "next_2_weeks": "1. TV spend increasing - 50/50\n2. Test new LP and creative\n3. New podcast drops"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "- New article page went live but without a cart - CPAs were pretty similar to our standard pages which gives me hope on LPs. The page is still not fully fixed and CPAs have crept up\n- Podcasts like Tucker and Dan Bongino are showing much better CPAs than Meta. and these are sub CPAs, which are better for LTV\n- TV spend has increased - While CPAs in the MMM still look strong, there is definitely spillover to Amazon and hopefully retention",
+      "next_2_weeks": "- Net new creative for Meta should be coming in this week\n- New landing page platform Jurni is currently getting onboarded, which will allow us to be much faster with LP testing\n-Re-signing with Tucker\n- New influencers launching"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "- Mads notes: BIG strides on cholesterol regulatory front this week (thank you Isadora!!!). \n- \u201cPills\u201d and \u201chigh cholesterol\u201d approved\n- Working on postmenopause/cholesterol test \n\n- Saw the most new customers yet but that did come at the expense of CAC due to testing\n- Podcast still performing best with Tucker and Dan Bongino being our top shows, then TV, YouTube, Applovin (more retargeting), Meta\n- Increase in TV spend put pressure on CAC (increases in Amazon and retail?)\n",
+      "next_2_weeks": "- Implementing new language into cholesterol creative\n\n- Puling back on TV spend this month - still higher than our norm, but trying to find the sweet spot\n- Launched some ads in legacy ASC in meta which is showing better performance but also hitting less net new\n- Commited to 2x/mo with Dan Bongino, renewed Tucker, & testing 11 new shows for April\n- Planning a YouTube TV incrementality test once our current ones finish in a few week"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- Started to cut the fat across all channels in order to bring down CAC. In the past few days we have been hitting close to our $225 goal with all in spend (this includes LTV testing)\n- Paused Applovin, Pinterest, TikTok, Snapchat, Twitter until stronger creative is made and more winners found",
+      "next_2_weeks": "- Launching new messaging across digital to get more problem/solution focused and help the algo find better audiences\n- Ramping up on Podcast shows. This channel is bringing in the highest sub rate and therefore high LTV cohorts"
+    },
+    {
+      "function": "Acquisition",
+      "objective": "Meaningfully scale Cholesterol with improving LTV/CAC dynamics",
+      "lead": "Ari / Madeline / Daley",
+      "status": "Behind",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "- CAC dropped significantly MoM while mainting volume. \n- Increased Meta spend (total of 32%) for more media and creative testing finding some wins with ASC and CASC campaign types\n- TV came in at 25% of spend, lowering almost 50% in spend MoM. Keeping an eye on how it affects halo and performance in other channels\n- Podcast was 15% of mix, with top shows still being Tucker and Dan Bongino",
+      "next_2_weeks": "- Smaller channels will continue to be shut off until there are some video wins\n- Lowering TV spend from 60/40 liver/cholesterol to 70/30 to get us closer to the $200 DTC CAC by June\n- Early data is showing cholesterol LTV around the same as liver, but because of higher DTC CACs, LTV/CAC ratio is a bit low and needs to improve. Avg subscription rate is equal to liver.\n- New cholesterol dossier delivered, providing feedback to push slightly riskier on some claims, should finalize next week and then plan to roll out across ads/LPs/PDP"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "1. Label SFP initiated with third party\n2. Reviewed BP Dossier with Legal\n3. Dose for Blood Pressure\u00ae Claims Summary - ready for hand off to Marketing\n4. 4wk study has been submitted to the ethical commitee, samples ready to ship to India",
+      "next_2_weeks": "1. Update dossier with additional studies. \n2. 4 wk study more finalized timeline next week\n3. Marketing to compile copy for label, start initial work on label master/draft\n4. Continue: Label SFP assessment by third party"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "1. Marketing finalized label copy\n2. Label Master (2oz and 16oz) finalized (minus SFP) for artwork creation\n3. Samples sent to Eurofins for SFP analysis\n4. New goal: Safe to take while pregnant/nursing\n5. BP Consumer Insights Vendor contract signed",
+      "next_2_weeks": "1. Creative to complete artwork for 2oz and 16oz (minus SFP)\n2. SFP from Eurofins expected\n3. Blood Pressure Claims Team Meeting + channel leads will start putting together launch plans\n4. BP Consumer Insights Kickoff + Customer Interviews"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "1. Creative to completed artwork for 2oz and 16oz (minus SFP)\n2. SFP - Have not received from Eurofins\n3. Clinical study - 4-wks delayed due to shipment delay. \n4. Messaging/Claims call with all channel leads\n5. Consumer Insights customer calls \n6. Channel leads are starting their launch plans/strategy for the DTC launch",
+      "next_2_weeks": "1. Submit formula to Legal for tox assessent on \"Safe to take while pregnant/nursing\"\n2. Consumer Insights call on Wednesday\n3. Channel plans and all briefs will be finalized so execution on assets can start\n4. Blood Sugar - Formula, decisions (base formula is decided, botanical blends are in process of being reviewed/cost)"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "RA \n* BP SFP --> Working through the process, no update yet. Should have more input next week. \n\nMarketing\n* Channel plans--> Call moved to next week so Mike can join. \n* Insert card--> RA finalized, pending Mike's review to finalize for MKT. ",
+      "next_2_weeks": "RA \n* BP SFP finalized \n\nMarketing\n* BP Sleeve finalized\n* Insert card finalized\n* Channel plans and briefs finalized "
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "RA/Science\nRA: \n1. SFP is with creative to add to label. \n2. Jackie, Regulatory Affairs Manager, start date 5/4. \n\n\nMarketing\n\u2022 Started work on messaging testing thru consumer insights\n\u2022 Paused work due to delays in clinical study timeline and Mike joining the team",
+      "next_2_weeks": "RA/Science\nScience: \nDr. Patel is flying to India to produce clinical study samples there and start the clinical by EOM. \nRA: Finalize BP label 2oz and 16oz. \n\n\n\nMarketing\n\u2022 Christina, Mike and Amanda regrouping on Marketing timeline today to finalize a launch date based on new timeline of having clinical study data back 7/15\n\u2022 Continue work on message testing thru consumer insights\n\u2022 Picking back up channel plan calls WO 4/27 and finalizing launch strategy"
+    },
+    {
+      "function": "Science / Reg",
+      "objective": "Launch Blood Pressure SKU demonstrating extensibility of the Dose platform",
+      "lead": "Guru / Isadora / Christina",
+      "status": "Behind",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "\n- Regrouped on timeline for launch 8/10 \n*Caveat that website redesign/brand overhaul timeline might affect this, still pending*\n- Finalized and ordered insert cards \n- Finalized sleeves\n- Clinical study samples arrived last Monday --> on track so far!",
+      "next_2_weeks": "-Channel strategy/kickoff calls next week\n-Launch channel plans finalized with leadership, briefs starting\n-Message testing wraps up\n-Sleeves ordered\n- Regulatory Affairs Manager - Jackie start date 5/6"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Confirmed journey for DFC study publication and authors\n- Submitted publication on DFYL (Unhealthy Pop)",
+      "next_2_weeks": "- Need to begin manuscript writing on DFYL 1 shot\n- Need to create strategy for clinical studies, science partnerships, KOLs and science advisory board"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "1. Finalised DFC manuscript with third-party authors\n2. Finalised formatting / comments for DFYL Unhealthy Population Study (should be published online in next few weeks)\n3. Signed consulting agreements with Science consultants under Guru (Sudipta and Jeanne)\n4. Conducted high level NPD review (aligned on Dose for Blood Sugar)",
+      "next_2_weeks": "1. Submit DFC manuscript to journal for publication\n2. Kick of Science documentation and audit (Jeanne Liang)\n3. Onboard Sudipta (other science affairs, i.e. protocol design w/ Dr. Patel)\n4. Kick off Dose for Blood Sugar consumer insights (ahead of trial design)\n5. Create strategy / timeline for cell cultures study\n6. Continue recruitment for VP of Science"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "1. Published addition clinical study (30 person Unhealthy population study) in Frontiers \n2. Cholesterol manuscript submitted in Journal of Dietary Supplements\n3. Began writing of 120 person Unhealthy Liver study\n4. Commenced interviews with Heidrick for VP of Science\n5. Began numerous workstreams with consultants (Dossier review, document review); onboarded prince",
+      "next_2_weeks": "1. Finalised writing of Large Liver unhealthy pop study \n2. Liaise with authors for journal selection \n3. Continue VP Science interviews\n4. Continue Dossier / Documentation reviews with consultants\n5. Commense Animal/Cell cultures study design\n6. Blood Sugar Insights"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "* Blood Sugar -->Paused for Mike's input\n* Third-party helping us with dossiers\n* RA hire (Regulatory Affairs Manager), last stages of process\n- Continued with VP Science recruitment ",
+      "next_2_weeks": "- Continuing to build out science function documentation (CARSE dossiers, SOPs, science storytelling documents)\n- Should have outcome on Cholesterol 2 shot study paper publishing\n- Should have 1 shot liver study manuscript writing complete (journal for that has been selected) \n"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- Finished manuscript draft of DFYL 1 shot study\n- Re-aligned recruiting pipeline; obtained solid candidates for Clin + Med Affairs background\n- Started documenting key science details and some initial science strategy ",
+      "next_2_weeks": "- Submitting 1 shot study manuscript to selected journal\n- Kicking off cell cultures and synergy study"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "- Submitted Liver 1 shot study for publication\n- DDW publication with Dr. Patel presenting\n- Main focus on recruiting; Vasu/Brooke/Libby meeting key candidates this week\n- Internal Science deck + documentation ongoing",
+      "next_2_weeks": "- SAB: Negotiate contracts with initial SAB members"
+    },
+    {
+      "function": "Science",
+      "objective": "Build scientific credibility, solid NPD pipeline and claims",
+      "lead": "Guru / Vasu",
+      "status": "At Risk",
+      "period_start": "2026-05-11",
+      "last_2_weeks": "",
+      "next_2_weeks": "- finalize SAB members\n- Align on PRO Study PRD and partner"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Launched winback strategy for Liver\n- Launched new onboarding for Liver\n- Launched FB Community \n- Launched Tapp experience",
+      "next_2_weeks": "- Finalise 30 day test plan\n- Launch new Cholesterol Onboarding\n- Launch Loyalty merch"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "1. Finalised RFM model, segmentation and initial test offers\n2. Completed loyalty sourcing and orders for test; aligned with Supply and Ops\n3. Implemented TAPP v.1 experience",
+      "next_2_weeks": "1. Need to implement RFM offer tests\n2. Need to finalise 30 day bottle PRD, planning and test design\n3. Need to launch Onboarding Calling initiative (awaiting consent button currently in Dev queue)\n4. Need to implement TAPP v.2 experience\n5. Data deep-dive & review on February performance and Skio migration"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "1. Conducted deep dive into subscription management trends (frequency, pause, skip, delay)\n2. Built out new dashboard views from Skio \n3. Launched reactivation campaign with Zaymo\n4. RFM strategy launch blocked by data issue in CDP \n5. Conducted 10+ consumer insights calls on Frequency Change \n6. Rounding out planning for 30 day test",
+      "next_2_weeks": "1. Launch RFM \n2. Conduct product marketing review / initiative on product overstock + product education (>1 shot consumption a day + consistency)\n3. Launch Tapp v.2 (more days and content added)\n4. Launch habit tracker magnets \n5. Conduct loyalty gifting test"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "- Saw improved retention results from new Onboarding \n- Launched loyalty gifting test\n- Launched majority of RFM emails\n- Set up new dashboards (RFM historicals, waterfall bridges, new Skio subscription dashboards)\n- Onboarded new consultant for Onboarding call test\n- Cancellation flow review (analysis with Skio) ",
+      "next_2_weeks": "- Retention team meeting in Miami for onsite for Q2 strategy\n- Evaluate connection between acquisition & retention\n- Initiate RFM strategy (full customer base)\n- Complete PRDs for major Q2 initiatives \n- Evaluate loyalty platform (Tapp)\n- Review Loyalty gift testing data\n- Review RFM data\n- Finalise 20oz (30 day serving) test details\n- Onboarding call test beginning\n- New Pamphlets for box brief\n- Complete Cancellation PRD (videos etc.) "
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- Hosted retention onsite with team and CS\n- RFM strategy in place\n- Connecting acquisition with LTV\n- Received first cut of data from RFM emails\n- Launched loyalty gifting test\n- Tapp improvements\n- First bloodwork meeting with Choose health",
+      "next_2_weeks": "- Launching minimum cycle commitment annual campaign emails & paused subscribers campaign \n- Finalising pamphlet with more detailed usage guidance\n- Winback M2/3\n- Cancellation prevention optimisation\n- Launch offer tests (annual, RFM)\n- Blood Pressure kick-off\n- Master offers doc\n- Tapp results analysis"
+    },
+    {
+      "function": "Retention",
+      "objective": "Re-engineer the customer journey and build toward best-in-class retention",
+      "lead": "Thomas / Libby",
+      "status": "Behind",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "- Finalised pamphlet\n- Finalised Pause campaign\n- Winback 2/3 and annual campaign development ongoing\n- Launched RFM v2 \n- Para dev ongoing\n- Acquisition + Retention project ongoing\n- 30-Day product post-purchase experience finalised\n- Commitment plan disclaimer",
+      "next_2_weeks": "- Review last 2 month retention results & levers\n- Analyse results Tapp VS Typeforms\n'- Launch pause and annual campaign\n- Launch v3 RFM\n- Launch winback 2/3\n- Complete customer portal design (and launch?)\n- Receive Creative Launch data\n- Receive initial read/results from loyalty gifting test\n- Launching 30 day test\n- Cancellation prevention progress"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Re-engineer lines and packaging to support new customer/retention initiatives",
+      "lead": "Abid / Salim",
+      "status": "On Track",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "1. Commensed new box design\n2. Packing of physical items",
+      "next_2_weeks": "1. Will send items in next few weeks\n2. Finalise larger box design"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Re-engineer lines and packaging to support new customer/retention initiatives",
+      "lead": "Abid / Salim",
+      "status": "On Track",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- Supported retention loyalty gifting test ",
+      "next_2_weeks": "- Supporting retention on pamphlet initiative"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Contacted 2547 of IQVIA Clinics YTD with 10% sample acceptance rate (201 samples sent)\n- Inserviced 18 GIs/Hepatologists\n- Attended 1 tradeshow with 20 leads \n- On track to launch HCP website 2/18",
+      "next_2_weeks": "- Contact an additional 1000 IQVIA Clinics and push sample acceptance rate up to 13.6% (send total of 400 samples) \n- Inservice 40 GIs/Hepatologists\n- Attend 2 more tradeshows with goal of 200 leads \n- Launch HCP website 2/18                                                                      Additional Notes: Doximity marketing and Trusted survey both kicked off"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "- 3682 IQVIA Clinics called upon YTD (contact made with 621) and sample acceptance rate of 32.2% (total of 285 samples sent)\n- Inserviced 43 GIs/Hepatologists (22 IQVIA Providers)\n- 3 tradeshows attended with 124 leads\n- HCP website launched on 2/19 - but continuing to make post launch updates ",
+      "next_2_weeks": "- Make an additional 1000 IQVIA Clinic outreach calls and keep sample acceptance rate above 30% (send total of 400 samples) \n- Inservice a total of 65 GIs/Hepatologists\n- Attend 1 tradeshow with 100 leads\n- Continue to optimize ForClinicians website \nAdditional Notes: Emory KOL Dinner planned in ATL for 3/15, Ben following up on research KOL at Helen DeVos, Hiring for additional sellers, medical maketer and field sales in progress\n"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "- 4648 IQVIA Clinics called upon YTD (contact made with 980 times with 666 clinics or 23% of the IQVIA Accounts) and sample acceptance rate of 26.2% (Total of 355 samples sent)\n- Inserviced 61 GIs/Hepatologists (34 IQVIA Providers)\n- 4 tradeshows attended with 150 leads\n- HCP website launched with post-launch optimations in progress and website announcement email sent",
+      "next_2_weeks": "- Make an additional 1000 IQVIA Clinic outreach calls and get sample acceptance rate back above 30% (send total of 420 samples) \n- Inservice 85 GIs/Hepatologists\n- Next Tradeshow is A4M Spring Congress, April 10\n- Continue to optimize HCP website and start to drive traffic to the site w/ doximity campaign launch by 3/26, sales team activity, tradeshows and email campaign"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "- 6391 IQVIA Clinics called upon YTD (contact made with 1505 time with IQVIA clinics and 911 accounts  or 31% of the IQVIA Accounts) and sample acceptance rate of 24.1% (Total of 392 clinc samples sent)\n- Inserviced 77 GI/Hepatologists \n- 4 Tradeshows attended with 150 leads\n- HCP site launch complete\n\nAdditional Updates: \n- Doximity Launch complete with 7907 light engagements and 304 deep engagements since launch on 3/26\n- 6 KOLs in pipeline for varying partnerships including speaking, research and SAB\n- 132 direct patient samples sent\n",
+      "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and get sample acceptance rate back above 30% (send total of 435 samples) \n- Inservice 95 GIs/Hepatologists\n- Next Tradeshow is A4M Spring Congress, April 10\n\nAdditional Notes: \n- working to get new ISR up and running in next 2 weeks\n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging\n- prep for DDW 2026 - poster, GI networking event and booth assets"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- 7394 IQVIA Clinics calls made YTD (contact made 1900xs with IQVIA clinics and 1066 accounts  or 37% of the IQVIA Accounts) and sample acceptance rate of 22.5% (Total of 427 clinc samples sent)\n- 94 Inservices Complete\n- 5 Tradeshows attended with 450 leads\n- HCP site launch complete\n\nAdditional Updates: \n- Trusted by Gastroenterologists claim won\n- Abstract accepted to the FNCE Conference\n- Research conversations with Marshall University and Helen DeVos/Michigan State in progress\n- Doximity Launch complete with 17994 light engagements and 647 deep engagements since launch on 3/26\n\n",
+      "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 110 total inservices\n- Next Tradeshow is DDW: May 2-5 - that will include a netowrking event and poster presentation\n\nAdditional Notes: \n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging\n"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "Updates: \n- Digestive Disease Week (DDW) this weekend!: Booth, Poster and Networkign Event\n- Sales Training to tighten pull-through\n- Met with Legal again this week and finalizing KOL contracting\n- Medical Marketer starting 5/20 - focuse on building out the HCP Journey with focus on email to start\n\n- 8562 IQVIA Clinics sales activitives made YTD (contact made 2313xs with IQVIA clinics and 1204 accounts  or 41% of the IQVIA Accounts) and sample acceptance rate of 20.8% (Total of 427 clinc samples sent)\n- 127 Inservices Complete\n- 5 Tradeshows attended with 450 leads\n- HCP site launch complete\n\n",
+      "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 150 total inservices\n- Next Tradeshow is GHAAP Regional in LA\n\n \nAdditional Notes: \n- continuing to optimize our messaging to improve pull through of samples, specifically patient sample program\n- Sales working the total office call\n- launch min cycle test page to improve pull through and address cost objection, will add to marketing materials and sales messaging"
+    },
+    {
+      "function": "HCP",
+      "objective": "Build out Dose\u2019s HCP network to demonstrate clinical credibility and obtain professional endorsement",
+      "lead": "Alix",
+      "status": "On Track",
+      "period_start": "2026-05-11",
+      "last_2_weeks": "- DDW: Abstract presented and published, 141 leads collected and initial follow up completed, hosted first Dose Social\n- 3 KOLs ready to sign contracts, waiting on legal for final contract draft\n- 81 HCPs signed up for HCP Accounts and 34 ordering samples - team focused on pull through\n- Working with Retention team to pull through patient sample requests (xx sample Requests)\n\n \nAdditional Notes: \n- 9388 IQVIA Clinics sales activitives made YTD (contact made 2543xs with IQVIA clinics and 1283 accounts  or 44% of the IQVIA Accounts) and sample acceptance rate of 20.8% (Total of 513 clinc samples sent)\n- 127 Inservices Complete\n- 7 Tradeshows attended with 603 leads\n",
+      "next_2_weeks": "- Make an additional 1500 IQVIA Clinic outreach calls and keep sample acceptance rate above 20%\n- Complete 150 total inservices\n- Next Tradeshow is GHAAP Regional in TX\n\n \nAdditional Notes: \n- Execute initial KOL contracts and finalize SAB members\n- train clinical nutritionist on sample folloe-up\n- Sales continuing to work the total office call to pull through patient samples\n"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Received first Hy-Vee PO, appointed a broker with merch agency to support launch.\n- Shipper designs confirmed\n- Confirmed Chol 16oz launch in: HEB, United, VS and Wegmans\n- Fresh Thyme Demo's completed\n- Sprouts Jan perfromance +112% YoY $785/S/W (new record!)",
+      "next_2_weeks": "- Negotiate launch plan with Target\n- Confirm launch timing of Chol 16oz in Wegmans and HEB\n- Order 200 shippers\n- Confirm Q2 display plan with Sprouts"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "- Confirmed Q2 displays in Sprouts, Apr Crate Stack, May Endcap, June 2oz barrells.\n- Confirmed 16oz Chol launch in HEB from May, and Wegmans in Apr.\n- Continued Target negotiations, started supplier induction paperwork, submitted for Endcap space for launch, started POS endcap support packagae design work.\n- Booked Demos with Sprouts for Apr event.\n- Presented to 150 HEB store managers and seeing instant reaction on increased displays",
+      "next_2_weeks": "- Continue Target negotiations drilling deeper into detail, leveraging exclusivity for max display launch plan and keeping trade spend to a minimum\n- Order shippers for HEB, Sprouts, TFM, Wegmans\n- VS 16oz Chol Launch\n- VS brand summit"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "- Target negotiations continue to progess, anticipating conclusion by 1st week of April.\n- Modus onboarding  to support greater forecasting accuracy and enhanced trade management\n- Lindsey Goodwin onboarding 3/16\n- Launched into Hy-Vee - pricing needs review\n- Reviewing UNFI business and meeting with alternative Distros to have greater control of our velocity narrative\n- Sprouts Q2 plan finalized with 1 end cap and 2 crate stacks\n- Packaging review underway",
+      "next_2_weeks": "- Review Target deal with Exec\n- Continue work on getting shipper program live with key retail partners\n- Reforecast using Modus\n- Pitch to Whole Foods and manage them on a 2027 critical path\n- Continue to progress packaging changes"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "- Target deal next steps:\n* Payment Terms\n* Signage Costs\n* Marketing Plan\n* Supply Chain ramp up\n* Final visibility plan\n\n- Fixing KeHe availability\n\n- Sprouts 80% agreed\n\n- Whole Foods kick-off\n\n- Vitamin Shoppe Brand Summit\n\n- Lindsey Onboarding\n\n- Modus Onboarding",
+      "next_2_weeks": "- Close Target Deal\n- Submit 3+9 forecast via Modus\n- Continue with packaging upgrades program\n- Kick Off Target Marketing Program\n- Build Target Supply Chain Program"
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "- Landed Target\n* Outstanding item is payment terms\n* 3x Endcaps, 2x Roller Towers\n* 8 lines - Brand Block Merchandising\n- KeHE march stock issue rectified\n- Onboarded Modus\n- Kicked off Target Marketing Program\n- Shared Supply Chain Forecasts ",
+      "next_2_weeks": "- Move into Execution Phase on Target (Aug 28)\n* New Vendor Setup\n* New Line Setup\n* Agree Production and Packing Plan\n* Agree launch tower signage and hand over to design\n\n- Close Q3 Trade Plan with Sprouts\n- Improve implementation at Hy-vee\n- Retail attribution model v1."
+    },
+    {
+      "function": "Retail",
+      "objective": "Continue retail growth through new and existing partners, SKU expansion and accelerated velocity",
+      "lead": "Johnny",
+      "status": "Behind",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "Target\n* waiting on payment terms\n* Launch tower planning\n* Supply chain planning\n* Printed bottles - plan needs careful management\n* Submission of April BP launch\n\nSprouts\n* Q3 locked - On secondary display July - November!\n\nPackaging\n* Locked in structual packaging and design improvements on the 12pk, will improve bottle safety, packaging efficiency and deisgn \n\nHy-vee\n* Escalated our concerns and set a 4 week turnaround expectation- ",
+      "next_2_weeks": "Target\n* Rnd 1 designs of tower\n* Setup of EDI\n* Mock PO\n* Resolution season submission\n* Online plan and Roundel activation\n\nSprouts\n* May Endcap goes live\n\nVS\n* May Endcap goes live\n\nWegmans\n* New SKUs launch"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-02-16",
+      "last_2_weeks": "- Trial delayed due to wiring and plumbing issue. Trial expected this week                                                                                                            -Saving of 1.6 M/annum in the bag,  - 800 k expected by next month                                                                                         - Waiting for design for box and gift details to work on the new line and packaging ",
+      "next_2_weeks": "-  Conduct trial and address issues during trial                       -  Prepare for Pilot production                                                 - Complete the trial of new sleeves and get samples of 16 oz local bottles                                                                                - Design the box for retention and plan layout "
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-03-02",
+      "last_2_weeks": "- Trial delayed again as we found major leakage in tanks.         -16 Oz Sleeve trial conducted , color issues being addressed                                                                                         -20 Oz Bottles being procured & sleeves dieline in place                                                                - Waiting for samples to create a concept of box ",
+      "next_2_weeks": "- Replace the tanks with new tanks                                     - Conduct Trials using CIP tank                                               - Trial of  Second set of 16 Oz sleeves for trial from new vendor                                                                     - Design of 20 Oz box and Rentention box"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-03-16",
+      "last_2_weeks": "- Work out way around the tanks with CIP and RO tank.  Piping and control completed                                                       -Order placed for new tanks                                                                                                                            -20 Oz sleeve design complete, samples expected this week.                                                                 -20 Oz box design frozen, waiting for quote                                                                                        - Gift Items received for rentention",
+      "next_2_weeks": "- CIP of system and Trial run                                                                                   - Order box and Sleeves for 20 OZ                                           -Packaging and shipping of first retention gifts "
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-03-30",
+      "last_2_weeks": "Boiler Fired up- Steam generation & testing succesful \nCIP completed\nPreparation for trial being done\n20 Oz Sleeves received & Boxes ordered\nAll gift item except magnet packed, Gift items being shipped from 4/2\n",
+      "next_2_weeks": "Conduct Trial with small batch and then ramp up\nPrepare for Pilot run \nPush County for Permit \nPack Magnet and ship the gift items\nProduce 15k - 20 OZ bottles and Pack"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-04-13",
+      "last_2_weeks": "Trial of line without active succesful \nPreparation for further trial and Pilot\nNew Warehouse lease signed\nAll gift item except magnet being shipped\nNew box fully cardboard design for 3 Pack identified, negotiating on price\n",
+      "next_2_weeks": "Conduct Trial with active and run Pilot\nContinue Pushing County for Permit \nProduce and Pack 20 Oz bottles\nTrial of painted 2 oz bottles \nNew warehouse rack finalization"
+    },
+    {
+      "function": "Supply Chain",
+      "objective": "Launch new manufacturing facility and scale up production",
+      "lead": "Abid / Salim",
+      "status": "Behind",
+      "period_start": "2026-04-27",
+      "last_2_weeks": "Two Trials with Active conducted, Taste profile is still different\nProblem faced with Equipments , being addressed\n90% of gift item shipped, except magnet and travel case\nNew 3 pack, 6 pack and 24 pack design being finalized. \n20 Oz 25K bottles produced and partly packed\n2 oz painted bottle trial conducted - issue of Turmeric stain\n",
+      "next_2_weeks": "Modify equipment and run pilot\nContinue Pushing County for Permit \nFinalize 3 pack and 24 pack design and price. Release PO\nDrop test 6 Pack boxes\n"
+    }
+  ]
+}

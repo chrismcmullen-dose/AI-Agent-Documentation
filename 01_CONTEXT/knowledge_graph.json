@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "title": "Dose Daily Knowledge Graph",
+    "version": "2.0",
+    "generated": "2026-05-13",
+    "standard": "Datacore (GBQ) Native",
+    "business_rules": {
+      "ltv_formula": "LTV = LTR × 0.67",
+      "fulfillment_model": "Option 2",
+      "margin_floor": 0.67
+    }
+  },
+
+  "entities": {
+    "customer": {
+      "description": "A unique person who has interacted with Dose Daily (prospect, one-time buyer, or subscriber)",
+      "canonical_key": "customer_id (INT64)",
+      "golden_record": "dosedaily-prod.marts.dim_customer",
+      "source_tables": {
+        "raw_shopify": "dosedaily-raw.hevo_dataset_dosedaily_raw_LVdb.customers",
+        "raw_skio": "dosedaily-raw.skio_subscriptions.Order.storefrontUserId (STRING → INT64)",
+        "prod_dim": "dosedaily-prod.dim_customers.customers",
+        "prod_cdp": "dosedaily-prod.dim_customers.customer_cdp",
+        "prod_mart": "dosedaily-prod.marts.dim_customer"
+      },
+      "id_mappings": {
+        "shopify_customer_id": {
+          "type": "INT64",
+          "source": "Shopify Admin API",
+          "column": "customers.id → dim_customers.customers.customer_id"
+        },
+        "skio_storefront_user_id": {
+          "type": "STRING",
+          "source": "Skio",
+          "column": "Order.storefrontUserId",
+          "join_note": "Not a direct INT64 join — requires identity resolution via email or external mapping"
+        },
+        "email": {
+          "type": "STRING",
+          "source": "Cross-platform",
+          "column": "customers.email = Order.storefrontUserEmail",
+          "role": "Fallback join key when ID mapping unavailable"
+        },
+        "rudderstack_anonymous_id": {
+          "type": "STRING",
+          "source": "RudderStack",
+          "dataset": "dosedaily-raw.rs_profiles_core"
+        }
+      },
+      "segmentation_fields": {
+        "subscription_segment": "Lifecycle stage: new, active, paused, cancelled, churned",
+        "rfm_group": "Behavioral segment from Recency-Frequency-Monetary scoring",
+        "rfm_score": "Composite R+F+M score string (e.g., '544')",
+        "is_multi_product_customer": "Purchased 2+ distinct products",
+        "has_active_subscription": "Currently has at least one active subscription",
+        "first_product_category": "Category of first product purchased (liver, cholesterol, soreness, skin, variety, bundle)"
+      },
+      "lifecycle_flags": [
+        "is_prospect",
+        "is_one_time_customer",
+        "is_repeat_customer",
+        "has_active_subscription",
+        "has_paused_subscription",
+        "has_cancelled_subscription",
+        "has_ever_cancelled",
+        "has_ever_paused",
+        "cancelled_before_rebill",
+        "is_dormant",
+        "ordered_last_30_days",
+        "ordered_last_90_days"
+      ]
+    },
+
+    "order": {
+      "description": "A completed transaction on Shopify (DTC) or Amazon",
+      "canonical_key": "order_id (INT64)",
+      "golden_record": "dosedaily-prod.fct_orders.orders",
+      "source_tables": {
+        "raw_shopify": "dosedaily-raw.hevo_dataset_dosedaily_raw_LVdb.orders",
+        "raw_skio": "dosedaily-raw.skio_subscriptions.Order",
+        "prod_orders": "dosedaily-prod.fct_orders.orders",
+        "prod_line_items": "dosedaily-prod.fct_orders.order_line_items"
+      },
+      "id_mappings": {
+        "shopify_order_id": {
+          "type": "INT64",
+          "source": "Shopify",
+          "column": "orders.id → fct_orders.orders.order_id"
+        },
+        "skio_order_id": {
+          "type": "STRING",
+          "source": "Skio",
+          "column": "Order.id (Skio internal)"
+        },
+        "skio_platform_id": {
+          "type": "STRING",
+          "source": "Skio",
+          "column": "Order.platformId (= Shopify order ID, cast to INT64 for join)"
+        },
+        "shipstation_order_id": {
+          "type": "INT64",
+          "source": "ShipStation",
+          "column": "v_shipments.orderid"
+        }
+      },
+      "classification_fields": {
+        "customer_type": "new vs returning",
+        "customer_order_index": "Nth order for this customer (1 = first)",
+        "is_subscription": "Order contains subscription line items",
+        "order_purchase_type": "Granular: subscription_first, subscription_recurring, one_time_purchase",
+        "order_segment": "Business segment classification",
+        "order_type": "Order type classification"
+      },
+      "revenue_fields": {
+        "gross_revenue": "Total before discounts and refunds",
+        "net_revenue": "gross_revenue - discounts - refunds + shipping + tax",
+        "net_product_revenue": "Product revenue net of discounts and refunds (excludes shipping/tax)",
+        "line_item_gross_revenue": "Line-item level gross (order_line_items grain)",
+        "line_item_discount": "Line-item level discount allocation",
+        "allocated_refunds": "Refunds allocated proportionally to line items",
+        "allocated_shipping_revenue": "Shipping allocated proportionally to line items",
+        "average_unit_price": "Net product revenue / units_sold"
+      },
+      "product_flags": [
+        "contains_core_products",
+        "has_ebook",
+        "has_non_core_item",
+        "contains_liver",
+        "contains_cholesterol",
+        "contains_bundle"
+      ]
+    },
+
+    "order_line_item": {
+      "description": "A single product line within an order — the atomic grain for product-level revenue analysis",
+      "canonical_key": "line_item_id (INT64)",
+      "golden_record": "dosedaily-prod.fct_orders.order_line_items",
+      "parent_entity": "order",
+      "parent_join": "order_line_items.order_id = orders.order_id",
+      "classification_fields": {
+        "line_item_is_core_product": "TRUE = revenue-generating supplement",
+        "line_item_is_ebook": "TRUE = digital product (non-physical)",
+        "line_item_is_non_revenue_product": "TRUE = sample, gift, or $0 item",
+        "is_subscription_line_item": "TRUE = part of a subscription order",
+        "selling_plan_name": "Shopify selling plan (subscription frequency)"
+      },
+      "product_reference": {
+        "product_id": "INT64 — Shopify product ID",
+        "variant_id": "INT64 — Shopify variant ID",
+        "sku": "STRING — warehouse SKU",
+        "product_name": "STRING — clean product name",
+        "product_name_and_size": "STRING — name + size variant",
+        "product_category": "STRING — liver, cholesterol, soreness, skin, variety, bundle, immunity"
+      }
+    },
+
+    "subscription": {
+      "description": "A recurring billing relationship between a customer and a product",
+      "canonical_key": "subscription_id (STRING)",
+      "golden_record": "dosedaily-prod.marts.fct_subscription_events",
+      "source_tables": {
+        "raw_skio": "dosedaily-raw.skio_subscriptions.AnalyticsSubscriptionForCohort",
+        "prod_events": "dosedaily-prod.marts.fct_subscription_events",
+        "prod_cancellations": "dosedaily-prod.marts.fct_unified_cancellations",
+        "prod_daily_snapshot": "dosedaily-prod.marts.fct_daily_skio_subscriptions",
+        "prod_waterfall": "dosedaily-prod.marts.fct_monthly_subscription_waterfall",
+        "prod_event_log": "dosedaily-prod.fct_subscriptions.v_skio_subscription_event_log"
+      },
+      "event_taxonomy": {
+        "event_category": "billing, lifecycle, modification, dunning",
+        "event_action": "created, cancelled, paused, reactivated, skipped, swapped, billing_success, billing_failed",
+        "event_detail": "Granular reason (e.g., cancel reason, skip duration, swap details)"
+      },
+      "churn_fields": {
+        "cancelled_by_user_type": "customer, merchant, compliance",
+        "due_to_dunning": "TRUE = involuntary churn from failed payments",
+        "clean_cancellation_reason": "Standardized cancel reason",
+        "churn_type": "voluntary vs involuntary",
+        "tenure_days": "Days from first subscription to cancellation",
+        "cycles_completed": "Number of successful billing cycles before cancel"
+      }
+    },
+
+    "product": {
+      "description": "A sellable item in the Dose Daily catalog",
+      "canonical_key": "product_id (INT64 Shopify, STRING Skio)",
+      "source_tables": {
+        "raw_shopify": "dosedaily-raw.hevo_dataset_dosedaily_raw_LVdb.products",
+        "raw_skio": "dosedaily-raw.skio_subscriptions.Product",
+        "prod_dim": "dosedaily-prod.dim_product"
+      },
+      "hierarchy": {
+        "level_1_category": {
+          "field": "product_category",
+          "values": ["liver", "cholesterol", "soreness", "skin", "variety", "bundle", "immunity"],
+          "note": "Derived from product title/tags, not a raw Shopify field"
+        },
+        "level_2_product": {
+          "field": "product_name",
+          "examples": ["Liver", "Cholesterol", "Soreness & Recovery", "Skin Vitality", "Variety Pack", "Bundle"]
+        },
+        "level_3_variant": {
+          "field": "product_name_and_size",
+          "examples": ["Liver - 30 Day", "Liver - 90 Day", "Cholesterol - 30 Day"],
+          "source": "Combination of product title + variant title"
+        },
+        "level_4_sku": {
+          "field": "sku",
+          "note": "Warehouse-level identifier. Maps 1:1 to variant in most cases."
+        }
+      },
+      "classification": {
+        "is_core_product": "Revenue-generating supplement (TRUE for all categories above)",
+        "is_ebook": "Digital product, excluded from fulfillment and COGS",
+        "is_non_revenue_product": "Samples, gifts, promotional items ($0 value)"
+      }
+    },
+
+    "shipment": {
+      "description": "A physical fulfillment event — one or more products shipped to a customer",
+      "canonical_key": "shipmentid (INT64)",
+      "golden_record": "dosedaily-prod.fct_fulfillments.v_shipments",
+      "source_tables": {
+        "raw": "dosedaily-raw.shipstation_raw / dosedaily-raw.shipstation",
+        "prod": "dosedaily-prod.fct_fulfillments.v_shipments"
+      },
+      "cost_fields": {
+        "shipment_cost": "Carrier charge for this shipment",
+        "insurance_cost": "Insurance premium",
+        "total_shipping_cost": "shipment_cost + insurance_cost",
+        "customer_shipping_amt_paid": "What the customer paid for shipping",
+        "cost_per_pound": "Shipping cost efficiency metric"
+      },
+      "fulfillment_metrics": {
+        "fulfillment_hours": "Hours from order to ship",
+        "fulfillment_days": "Days from order to ship",
+        "shipping_region": "Derived geographic zone"
+      }
+    },
+
+    "cohort": {
+      "description": "A group of customers defined by their first order month — the unit of LTV analysis",
+      "canonical_key": "cohort_month (DATE) + cohort_age_days/months (INT64)",
+      "golden_record": "dosedaily-prod.fct_cohort_ltv.dtc_customer_ltv_daily",
+      "source_tables": {
+        "dtc_daily": "dosedaily-prod.fct_cohort_ltv.dtc_customer_ltv_daily",
+        "dtc_monthly": "dosedaily-prod.fct_cohort_ltv.dtc_customer_ltv_w_variables",
+        "amz_daily": "dosedaily-prod.fct_cohort_ltv.amz_customer_ltv_daily",
+        "amz_monthly": "dosedaily-prod.fct_cohort_ltv.amz_customer_ltv_monthly"
+      },
+      "ltv_fields": {
+        "cumulative_gross_revenue": "Total revenue without margin adjustment (= LTR)",
+        "cumulative_net_revenue": "Revenue net of discounts and refunds",
+        "cumulative_gross_ltv": "LTR per customer (cumulative_gross_revenue / cohort_size)",
+        "cumulative_net_ltv": "LTV per customer after margin: (cumulative_net_revenue / cohort_size) × 0.67",
+        "is_fulfillment_filtered": "TRUE = Option 2 fulfillment economics applied"
+      },
+      "segmentation_dimensions": [
+        "sub_vs_otp (subscription vs one-time purchase)",
+        "first_product_category",
+        "first_product_name_and_size",
+        "first_click_channel",
+        "last_click_channel",
+        "linear_channel",
+        "first_discount_code",
+        "acquisition_channel"
+      ]
+    }
+  },
+
+  "relationships": [
+    {
+      "from": "customer",
+      "to": "order",
+      "cardinality": "1:N",
+      "join": "dim_customers.customers.customer_id = fct_orders.orders.customer_id",
+      "notes": "A customer can have many orders. customer_order_index tracks sequence."
+    },
+    {
+      "from": "order",
+      "to": "order_line_item",
+      "cardinality": "1:N",
+      "join": "fct_orders.orders.order_id = fct_orders.order_line_items.order_id",
+      "notes": "An order contains one or more line items. Line items are the atomic revenue grain."
+    },
+    {
+      "from": "order_line_item",
+      "to": "product",
+      "cardinality": "N:1",
+      "join": "order_line_items.product_id = products.product_id AND order_line_items.variant_id = product_variants.variant_id",
+      "notes": "Each line item references one product variant. Product category is derived, not a direct FK."
+    },
+    {
+      "from": "customer",
+      "to": "subscription",
+      "cardinality": "1:N",
+      "join": "Via email (dim_customers.customers.email = fct_subscriptions.*.email_address) or customer_id mapping",
+      "notes": "A customer can have multiple subscriptions (e.g., Liver + Cholesterol). Skio uses storefrontUserId, not Shopify customer_id directly."
+    },
+    {
+      "from": "subscription",
+      "to": "order",
+      "cardinality": "1:N",
+      "join": "skio_subscriptions.Order.subscriptionId = AnalyticsSubscriptionForCohort.id; Order.platformId = orders.order_id (cast STRING→INT64)",
+      "notes": "Each subscription generates recurring orders. BillingAttempt links billing events to orders."
+    },
+    {
+      "from": "order",
+      "to": "shipment",
+      "cardinality": "1:N",
+      "join": "fct_orders.orders.order_id = fct_fulfillments.v_shipments.orderid",
+      "notes": "An order can have multiple shipments (split shipments, replacements). is_voided filters out cancelled labels."
+    },
+    {
+      "from": "customer",
+      "to": "cohort",
+      "cardinality": "N:1",
+      "join": "Derived from customer's first_order_date_pst truncated to month = cohort_month",
+      "notes": "Every customer belongs to exactly one cohort. Cohort tables are pre-aggregated — no customer-level grain."
+    },
+    {
+      "from": "order",
+      "to": "attribution",
+      "cardinality": "1:1",
+      "join": "fct_orders.orders.order_id = fct_customer.v_customer_attribution.order_id (cast STRING→INT64)",
+      "notes": "Each order has one attribution record with first-click, last-click, and linear channel assignments."
+    },
+    {
+      "from": "subscription",
+      "to": "cancellation",
+      "cardinality": "1:0..N",
+      "join": "marts.fct_subscription_events.subscription_id = marts.fct_unified_cancellations.subscription_id",
+      "notes": "A subscription may be cancelled and reactivated multiple times. fct_unified_cancellations merges Skio + Stay AI cancel events."
+    },
+    {
+      "from": "subscription",
+      "to": "dunning_window",
+      "cardinality": "1:0..N",
+      "join": "skio_subscriptions.AnalyticsDunningWindow.subscriptionId = AnalyticsSubscriptionForCohort.id",
+      "notes": "Failed payment recovery windows. Tracks billing attempts, recovery revenue, and eventual outcome (recovered vs lost)."
+    }
+  ],
+
+  "deduplication_rules": {
+    "hevo_tables": {
+      "pattern": "QUALIFY ROW_NUMBER() OVER (PARTITION BY id ORDER BY COALESCE(updated_at, __hevo__ingested_at) DESC) = 1",
+      "applies_to": "All tables in dosedaily-raw.hevo_dataset_dosedaily_raw_LVdb",
+      "reason": "Hevo appends new rows on every sync cycle. Without dedup, counts and sums are inflated."
+    },
+    "skio_tables": {
+      "pattern": "QUALIFY ROW_NUMBER() OVER (PARTITION BY id ORDER BY updatedAt DESC) = 1",
+      "applies_to": "All tables in dosedaily-raw.skio_subscriptions",
+      "reason": "Skio sync appends updated records. PK is always 'id' column."
+    },
+    "production_tables": {
+      "pattern": "None required",
+      "applies_to": "All tables in dosedaily-prod.*",
+      "reason": "Production tables are already deduplicated during the staging → fact/dim transformation."
+    }
+  }
+}

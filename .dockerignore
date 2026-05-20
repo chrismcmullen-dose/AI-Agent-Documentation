@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+.DS_Store
+.claude
+metadata/
+generate_*.py
+build_homepage.py
+dashboards.yaml
+*.md
+05_MEMORY_&_LOGS/
+04_OUTPUT_FINAL/
+03_WORKING_LAB/
+02_INPUT_RAW/
+01_CONTEXT/
+00_SYSTEM/

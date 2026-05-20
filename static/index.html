@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dose HQ — DoseDaily Analytics & Reporting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  /* Dose V1 Palette — forest greens + terra cotta on white */
+  --ink: #1B3A2A;
+  --ink-light: #2E5940;
+  --ink-muted: #5A7D6A;
+  --ink-soft: #8BA89A;
+  --accent: #C45A3C;
+  --accent-hover: #D97757;
+  --green: #5A8A4A;
+  --green-glow: rgba(90, 138, 74, 0.35);
+  --amber: #D4944C;
+  --amber-glow: rgba(212, 148, 76, 0.35);
+  --red: #C45A3C;
+  --red-glow: rgba(196, 90, 60, 0.4);
+  --bg: #FFFFFF;
+  --card-bg: #F8FBF9;
+  --card-hover: #F0F5F1;
+  --border: #D3E3D8;
+  --rule: #D3E3D8;
+  --soft: #B0CDB8;
+  --cream: #F0F5F1;
+  --card-shadow: 0 1px 3px rgba(27,58,42,0.06), 0 1px 2px rgba(27,58,42,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(27,58,42,0.1), 0 2px 4px rgba(27,58,42,0.06);
+  --radius: 8px;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-serif);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Masthead ── */
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px;
+  border-top: 4px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.subtitle {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.masthead-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.meta-block {
+  text-align: right;
+}
+
+.meta-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.meta-value {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.user-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 24px;
+  border-left: 1px solid var(--border);
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.user-name {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-light);
+}
+
+/* ── Container ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 48px 64px;
+}
+
+/* ── Agent Input Card ── */
+.agent-input-card {
+  position: relative;
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+
+.agent-glow {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(196, 90, 60, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.agent-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.agent-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green-glow);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px var(--green-glow); }
+  50% { opacity: 0.7; box-shadow: 0 0 16px var(--green-glow); }
+}
+
+.agent-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fff;
+  opacity: 0.7;
+}
+
+.agent-status {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.agent-subtitle {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.agent-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.agent-field {
+  flex: 1;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.agent-field::placeholder { color: rgba(255, 255, 255, 0.4); }
+.agent-field:focus { border-color: rgba(255,255,255,0.35); }
+
+.agent-send {
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  padding: 12px 16px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agent-send:hover { background: var(--accent-hover); }
+
+.agent-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.65);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border-color: rgba(255,255,255,0.25);
+}
+
+.agent-response {
+  margin-top: 20px;
+  padding: 16px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.agent-thinking {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+  animation: thinking-blink 1.5s ease-in-out infinite;
+}
+
+@keyframes thinking-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.agent-message {
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+/* ── Search Bar ── */
+.search-bar {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-muted);
+}
+
+.search-field {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-field:focus {
+  border-color: var(--ink-muted);
+  box-shadow: 0 0 0 3px rgba(27, 58, 42, 0.08);
+}
+
+.search-field::placeholder { color: var(--ink-muted); }
+
+.search-kbd {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+/* ── Recently Published ── */
+.recently-published {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px 24px;
+  margin-bottom: 40px;
+  background: var(--card-bg);
+}
+
+.strip-label {
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  background: var(--bg);
+  padding: 0 12px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.recent-item {
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: background 0.2s;
+}
+
+.recent-item:hover { background: var(--cream); }
+
+.recent-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.recent-title {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.recent-section {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+}
+
+/* ── Age label ── */
+.age {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+}
+
+/* ── Status Pips ── */
+.pip {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.pip-fresh {
+  background: var(--green);
+  box-shadow: 0 0 6px var(--green-glow);
+}
+
+.pip-watch {
+  background: var(--amber);
+  box-shadow: 0 0 6px var(--amber-glow);
+}
+
+.pip-stale {
+  background: var(--red);
+  box-shadow: 0 0 6px var(--red-glow);
+  animation: pulse-stale 1.5s ease-in-out infinite;
+}
+
+.pip-unknown {
+  background: var(--ink-muted);
+  opacity: 0.4;
+}
+
+@keyframes pulse-stale {
+  0%, 100% { opacity: 1; box-shadow: 0 0 6px var(--red-glow); }
+  50% { opacity: 0.6; box-shadow: 0 0 14px var(--red-glow); }
+}
+
+/* ── Taxonomy Sections ── */
+.taxonomy-section {
+  margin-bottom: 48px;
+}
+
+.taxonomy-section.hidden { display: none; }
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.section-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-number {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+}
+
+.section-icon { font-size: 1.3rem; }
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.section-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.section-blurb {
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  font-style: italic;
+  max-width: 400px;
+  text-align: right;
+}
+
+.section-count {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+}
+
+.section-audience {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ── Card Grid ── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* ── Cards ── */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: box-shadow 0.2s, transform 0.15s;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.card.hidden { display: none; }
+
+.card-featured {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.card-featured .card-desc { color: rgba(255, 255, 255, 0.65); }
+.card-featured .card-owner { color: rgba(255, 255, 255, 0.5); }
+.card-featured .tag { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.15); }
+.card-featured .age { color: rgba(255, 255, 255, 0.5); }
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-title {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.card-desc {
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  color: var(--ink-light);
+  line-height: 1.5;
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-tags {
+  display: flex;
+  gap: 6px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--ink-muted);
+}
+
+.card-owner {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+}
+
+/* ── Ribbons ── */
+.ribbon {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 2px 10px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.ribbon-flagship { background: var(--accent); color: white; }
+.ribbon-dev { background: var(--amber); color: var(--ink); }
+.ribbon-new { background: var(--green); color: white; }
+.ribbon-wip { background: var(--border); color: var(--ink-muted); }
+
+/* ── Footer ── */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 48px;
+  background: var(--bg);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-credits {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+}
+
+.footer-legend {
+  display: flex;
+  gap: 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .recent-grid { grid-template-columns: repeat(2, 1fr); }
+  .masthead { padding: 16px 24px; }
+  .container { padding: 24px; }
+}
+
+@media (max-width: 720px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .recent-grid { grid-template-columns: 1fr; }
+  .masthead { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .masthead-meta { flex-wrap: wrap; gap: 12px; }
+  .section-header { flex-direction: column; gap: 8px; }
+  .section-info { align-items: flex-start; }
+  .section-blurb { text-align: left; }
+  .agent-chips { flex-direction: column; }
+  .footer-content { flex-direction: column; gap: 12px; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-brand">
+    <h1 class="wordmark">Dose HQ</h1>
+    <span class="subtitle">DoseDaily Analytics & Reporting</span>
+  </div>
+  <div class="masthead-meta">
+    <div class="meta-block">
+      <span class="meta-label">Week</span>
+      <span class="meta-value">W20</span>
+    </div>
+    <div class="meta-block">
+      <span class="meta-label">Date</span>
+      <span class="meta-value">May 16, 2026</span>
+    </div>
+    <div class="user-block">
+      <span class="user-avatar">CM</span>
+      <span class="user-name">Chris McMullen</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  
+  <section class="agent-input-card">
+    <div class="agent-glow"></div>
+    <div class="agent-header">
+      <span class="agent-dot"></span>
+      <span class="agent-label">DoseDaily Agent</span>
+      <span class="agent-status">Online</span>
+    </div>
+    <p class="agent-subtitle">Ask a plain-English question about your data. No dashboard required.</p>
+    <div class="agent-form">
+      <input type="text" id="agent-input" class="agent-field" placeholder="e.g. Why did W19 miss target?" autocomplete="off" />
+      <button id="agent-send" class="agent-send" aria-label="Send">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10L17 3L10 17L9 11L3 10Z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <div class="agent-chips"><button class="chip" data-query="Why did W19 miss target?">Why did W19 miss target?</button><button class="chip" data-query="Top dunning failure reasons">Top dunning failure reasons</button><button class="chip" data-query="Cohort cancel mix vs last month">Cohort cancel mix vs last month</button><button class="chip" data-query="Pacing to monthly forecast">Pacing to monthly forecast</button></div>
+    <div id="agent-response" class="agent-response" style="display:none;"></div>
+  </section>
+
+  <div class="search-bar">
+    <svg class="search-icon" width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 12L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    <input type="text" id="search-input" class="search-field" placeholder="Filter dashboards…" autocomplete="off" />
+    <kbd class="search-kbd">⌘K</kbd>
+  </div>
+
+  
+  <section class="recently-published">
+    <div class="strip-label">Recently Published</div>
+    <div class="recent-grid">
+      
+      <a href="#" class="recent-item">
+        <div class="recent-status"><span class="pip pip-stale"></span><span class="age">22HR AGO</span></div>
+        <h4 class="recent-title">Source Connection Health</h4>
+        <span class="recent-section">🔍 Dose Integrity</span>
+      </a>
+      <a href="#" class="recent-item">
+        <div class="recent-status"><span class="pip pip-stale"></span><span class="age">22HR AGO</span></div>
+        <h4 class="recent-title">Freshness Tracker</h4>
+        <span class="recent-section">🔍 Dose Integrity</span>
+      </a>
+      <a href="#" class="recent-item">
+        <div class="recent-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+        <h4 class="recent-title">Pool Health Monitor</h4>
+        <span class="recent-section">⚡ Direct Dose</span>
+      </a>
+      <a href="#" class="recent-item">
+        <div class="recent-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+        <h4 class="recent-title">Growth & Creative Performance</h4>
+        <span class="recent-section">⚡ Direct Dose</span>
+      </a>
+    </div>
+  </section>
+
+  
+  <section class="taxonomy-section" data-section="01" id="section-01">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§01</span>
+        <span class="section-icon">💎</span>
+        <h2 class="section-title">The Daily Dose</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>The blended view of the entire company's performance.</em></span>
+        <span class="section-count">5 dashboards</span>
+        <span class="section-audience">Leadership / everyone</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card" data-title="daily flash report" data-description="a 24-hour snapshot of revenue, orders, and marketing spend compared to previous periods for quick performance checks." data-section="01">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Daily Flash Report</h3>
+      <p class="card-desc">A 24-hour snapshot of revenue, orders, and marketing spend compared to previous periods for quick performance checks.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">EXEC</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="ecommerce pulse" data-description="consolidated digital sales performance across all channels (dtc, amazon, etc.) focusing on conversion and aov." data-section="01">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Ecommerce Pulse</h3>
+      <p class="card-desc">Consolidated digital sales performance across all channels (DTC, Amazon, etc.) focusing on conversion and AOV.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">EXEC</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="spend & cac pacing" data-description="real-time tracking of marketing budgets vs. targets to ensure spend is aligned with customer acquisition cost (cac) goals." data-section="01">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Spend & CAC Pacing</h3>
+      <p class="card-desc">Real-time tracking of marketing budgets vs. targets to ensure spend is aligned with customer acquisition cost (CAC) goals.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="/wbr" class="card card-featured" data-title="wbr (weekly business review)" data-description="a comprehensive retrospective of the prior week's performance, analyzing week-over-week trends and goal attainment." data-section="01">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">17D AGO</span></div>
+      </div>
+      <h3 class="card-title">WBR (Weekly Business Review)</h3>
+      <p class="card-desc">A comprehensive retrospective of the prior week's performance, analyzing week-over-week trends and goal attainment.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">EXEC</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="okr tracker" data-description="strategic monitor for long-term objectives and key results and high-level business milestones." data-section="01">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">33D AGO</span></div>
+      </div>
+      <h3 class="card-title">OKR Tracker</h3>
+      <p class="card-desc">Strategic monitor for long-term Objectives and Key Results and high-level business milestones.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">MONTHLY</span><span class="tag">EXEC</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+  <section class="taxonomy-section" data-section="02" id="section-02">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§02</span>
+        <span class="section-icon">⚡</span>
+        <h2 class="section-title">Direct Dose</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>All metrics related to your owned digital flow — Shopify, Subscriptions, and Marketing.</em></span>
+        <span class="section-count">7 dashboards</span>
+        <span class="section-audience">Marketing / growth</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card" data-title="pool health monitor" data-description="leading indicators for the subscription/lead pool: conversion rate, move-out (churn) rate, and net growth (delta)." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Pool Health Monitor</h3>
+      <p class="card-desc">Leading indicators for the subscription/lead pool: conversion rate, move-out (churn) rate, and net growth (Delta).</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="customer retention & cohort health" data-description="analyzes how groups of customers (cohorts) return and repeat purchase over time based on their signup date." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">7D AGO</span></div>
+      </div>
+      <h3 class="card-title">Customer Retention & Cohort Health</h3>
+      <p class="card-desc">Analyzes how groups of customers (cohorts) return and repeat purchase over time based on their signup date.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="ltv & cumulative value" data-description="measures the lifetime value and total revenue generated by customers as they age within the brand's ecosystem." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">84D AGO</span></div>
+      </div>
+      <h3 class="card-title">LTV & Cumulative Value</h3>
+      <p class="card-desc">Measures the Lifetime Value and total revenue generated by customers as they age within the brand's ecosystem.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">MONTHLY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="order retention & cohort health" data-description="focuses on the frequency and timing of repeat orders within specific customer cohorts." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">8D AGO</span></div>
+      </div>
+      <h3 class="card-title">Order Retention & Cohort Health</h3>
+      <p class="card-desc">Focuses on the frequency and timing of repeat orders within specific customer cohorts.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="order-level category retention" data-description="identifies which product categories drive the highest repeat purchase rates and long-term loyalty." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">9D AGO</span></div>
+      </div>
+      <h3 class="card-title">Order-Level Category Retention</h3>
+      <p class="card-desc">Identifies which product categories drive the highest repeat purchase rates and long-term loyalty.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="subscription health monitor" data-description="specific metrics for recurring revenue, including active/paused subscribers, mrr, and churn velocity." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Subscription Health Monitor</h3>
+      <p class="card-desc">Specific metrics for recurring revenue, including active/paused subscribers, MRR, and churn velocity.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">GROWTH</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="growth & creative performance" data-description="granular performance data for ad creatives, tracking which visuals/copy drive the best roas and ctr." data-section="02">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">1D AGO</span></div>
+      </div>
+      <h3 class="card-title">Growth & Creative Performance</h3>
+      <p class="card-desc">Granular performance data for ad creatives, tracking which visuals/copy drive the best ROAS and CTR.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">MARKETING</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+  <section class="taxonomy-section" data-section="03" id="section-03">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§03</span>
+        <span class="section-icon">📦</span>
+        <h2 class="section-title">Marketplace Dose</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>Specific to the Amazon ecosystem and third-party marketplace health.</em></span>
+        <span class="section-count">3 dashboards</span>
+        <span class="section-audience">Marketplace manager</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card" data-title="amazon channel pulse" data-description="marketplace-specific metrics including glance views, buy box percentage, and total amazon-attributed sales." data-section="03">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">2D AGO</span></div>
+      </div>
+      <h3 class="card-title">Amazon Channel Pulse</h3>
+      <p class="card-desc">Marketplace-specific metrics including glance views, Buy Box percentage, and total Amazon-attributed sales.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">MARKETPLACE</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="amazon customer retention & cohort health" data-description="estimates repeat behavior for amazon shoppers based on available marketplace data." data-section="03">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-watch"></span><span class="age">8D AGO</span></div>
+      </div>
+      <h3 class="card-title">Amazon Customer Retention & Cohort Health</h3>
+      <p class="card-desc">Estimates repeat behavior for Amazon shoppers based on available marketplace data.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">MARKETPLACE</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="amazon ltv & cumulative value" data-description="calculates the long-term value of amazon-acquired customers relative to advertising cost (acos/tacos)." data-section="03">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-fresh"></span><span class="age">20D AGO</span></div>
+      </div>
+      <h3 class="card-title">Amazon LTV & Cumulative Value</h3>
+      <p class="card-desc">Calculates the long-term value of Amazon-acquired customers relative to advertising cost (ACOS/TACOS).</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">MONTHLY</span><span class="tag">MARKETPLACE</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+  <section class="taxonomy-section" data-section="04" id="section-04">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§04</span>
+        <span class="section-icon">🛒</span>
+        <h2 class="section-title">Retail Dose</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>Performance in the wild on physical shelves.</em></span>
+        <span class="section-count">1 dashboards</span>
+        <span class="section-audience">Sales / wholesale team</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card" data-title="pulse" data-description="performance tracker for physical storefronts or wholesale accounts, focusing on sell-through rates and local inventory." data-section="04">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-fresh"></span><span class="age">4D AGO</span></div>
+      </div>
+      <h3 class="card-title">Pulse</h3>
+      <p class="card-desc">Performance tracker for physical storefronts or wholesale accounts, focusing on sell-through rates and local inventory.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">WEEKLY</span><span class="tag">SALES</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+  <section class="taxonomy-section" data-section="05" id="section-05">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§05</span>
+        <span class="section-icon">⚙️</span>
+        <h2 class="section-title">Support Dose</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>The Backbone. Ensuring the liquid is bottled, shipped, and supported.</em></span>
+        <span class="section-count">2 dashboards</span>
+        <span class="section-audience">Ops manager / CX team</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card" data-title="fulfillment & shipping overview" data-description="tracks warehouse efficiency, click-to-ship times, shipping costs, and carrier delivery performance." data-section="05">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">2D AGO</span></div>
+      </div>
+      <h3 class="card-title">Fulfillment & Shipping Overview</h3>
+      <p class="card-desc">Tracks warehouse efficiency, click-to-ship times, shipping costs, and carrier delivery performance.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">OPS</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="cx pulse" data-description="monitors customer support health, including ticket volume, response times, and sentiment scores (nps/csat)." data-section="05">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">3D AGO</span></div>
+      </div>
+      <h3 class="card-title">CX Pulse</h3>
+      <p class="card-desc">Monitors customer support health, including ticket volume, response times, and sentiment scores (NPS/CSAT).</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">DAILY</span><span class="tag">CX</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+  <section class="taxonomy-section" data-section="06" id="section-06">
+    <div class="section-header">
+      <div class="section-meta">
+        <span class="section-number">§06</span>
+        <span class="section-icon">🔍</span>
+        <h2 class="section-title">Dose Integrity</h2>
+      </div>
+      <div class="section-info">
+        <span class="section-blurb"><em>The technical Purity Test. Ensuring the data formula is accurate and fresh.</em></span>
+        <span class="section-count">2 dashboards</span>
+        <span class="section-audience">Data analyst / tech</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      
+    <a href="#" class="card card-featured" data-title="source connection health" data-description="technical monitor to ensure all apis (shopify, meta, amazon) are communicating correctly with the dashboard." data-section="06">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">22HR AGO</span></div>
+      </div>
+      <h3 class="card-title">Source Connection Health</h3>
+      <p class="card-desc">Technical monitor to ensure all APIs (Shopify, Meta, Amazon) are communicating correctly with the dashboard.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">LIVE</span><span class="tag">DATA</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+
+    <a href="#" class="card" data-title="freshness tracker" data-description="displays the last-updated timestamp for all reports to ensure data integrity and prevent decision-making on stale info." data-section="06">
+      <div class="card-header">
+        <span class="ribbon ribbon-wip">WIP</span>
+        <div class="card-status"><span class="pip pip-stale"></span><span class="age">22HR AGO</span></div>
+      </div>
+      <h3 class="card-title">Freshness Tracker</h3>
+      <p class="card-desc">Displays the last-updated timestamp for all reports to ensure data integrity and prevent decision-making on stale info.</p>
+      <div class="card-footer">
+        <div class="card-tags"><span class="tag">LIVE</span><span class="tag">DATA</span></div>
+        <span class="card-owner">Chris McMullen</span>
+      </div>
+    </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <span class="footer-credits">Dose HQ · DoseDaily Data Team · Built with Datacore</span>
+    <div class="footer-legend">
+      <span class="legend-item"><span class="pip pip-fresh"></span> Fresh</span>
+      <span class="legend-item"><span class="pip pip-watch"></span> Watch</span>
+      <span class="legend-item"><span class="pip pip-stale"></span> Stale</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+
+// ── Search Filter ──
+const searchInput = document.getElementById('search-input');
+const sections = document.querySelectorAll('.taxonomy-section');
+const cards = document.querySelectorAll('.card');
+
+function filterDashboards(query) {
+  const q = query.toLowerCase().trim();
+
+  cards.forEach(card => {
+    if (!q) {
+      card.classList.remove('hidden');
+      return;
+    }
+    const title = card.dataset.title || '';
+    const desc = card.dataset.description || '';
+    const match = title.includes(q) || desc.includes(q);
+    card.classList.toggle('hidden', !match);
+  });
+
+  sections.forEach(section => {
+    const visibleCards = section.querySelectorAll('.card:not(.hidden)');
+    section.classList.toggle('hidden', visibleCards.length === 0 && q.length > 0);
+  });
+}
+
+searchInput.addEventListener('input', (e) => filterDashboards(e.target.value));
+
+// ── ⌘+K Shortcut ──
+document.addEventListener('keydown', (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+    e.preventDefault();
+    searchInput.focus();
+    searchInput.select();
+  }
+});
+
+// ── Chip Handlers ──
+document.querySelectorAll('.chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    const agentInput = document.getElementById('agent-input');
+    agentInput.value = chip.dataset.query;
+    agentInput.focus();
+  });
+});
+
+// ── Agent Input ──
+const agentSend = document.getElementById('agent-send');
+const agentInput = document.getElementById('agent-input');
+const agentResponse = document.getElementById('agent-response');
+let sessionHistory = [];
+
+async function sendAgentQuery() {
+  const query = agentInput.value.trim();
+  if (!query) return;
+
+  sessionHistory.push({ role: 'user', content: query });
+
+  agentResponse.style.display = 'block';
+  agentResponse.innerHTML = '<div class="agent-thinking">Thinking…</div>';
+
+  try {
+    const res = await fetch('/api/agent/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query, history: sessionHistory }),
+    });
+
+    if (!res.ok) throw new Error('Agent unavailable');
+    const data = await res.json();
+    sessionHistory.push({ role: 'assistant', content: data.answer });
+    renderAgentHistory();
+  } catch (err) {
+    // Stub fallback for v1
+    const stubAnswer = "This feature is coming soon. In the meantime, try one of these dashboards:";
+    sessionHistory.push({ role: 'assistant', content: stubAnswer, stub: true });
+    renderAgentHistory();
+  }
+}
+
+function renderAgentHistory() {
+  let html = '';
+  sessionHistory.forEach((msg, i) => {
+    if (msg.role === 'user') {
+      html += '<div class="agent-message" style="opacity:0.5;margin-bottom:8px;">▸ ' + escapeHtml(msg.content) + '</div>';
+    } else {
+      html += '<div class="agent-message" style="margin-bottom:12px;">' + escapeHtml(msg.content);
+      if (msg.stub) {
+        html += '<div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">';
+        html += '<a href="/wbr" class="chip" style="text-decoration:none;">Omnichannel Executive Summary</a>';
+        html += '<a href="/dashboards/refill-rate-retention-subscriptions" class="chip" style="text-decoration:none;">Retention & Subscriptions</a>';
+        html += '<a href="/dashboards/purity-test" class="chip" style="text-decoration:none;">The Purity Test</a>';
+        html += '</div>';
+      }
+      html += '</div>';
+    }
+  });
+  agentResponse.innerHTML = html;
+}
+
+function escapeHtml(text) {
+  const d = document.createElement('div');
+  d.textContent = text;
+  return d.innerHTML;
+}
+
+agentSend.addEventListener('click', sendAgentQuery);
+agentInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    sendAgentQuery();
+  }
+});
+
+</script>
+
+</body>
+</html>

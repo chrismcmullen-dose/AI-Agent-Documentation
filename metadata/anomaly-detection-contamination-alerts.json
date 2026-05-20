@@ -1,0 +1,7 @@
+{
+  "dashboard_id": "anomaly-detection-contamination-alerts",
+  "last_refreshed": "2026-05-14T10:03:59.137473+00:00",
+  "last_published_at": "2026-05-14T10:24:59.137473+00:00",
+  "row_count": 27661,
+  "error_rate_24h": 0.0126
+}

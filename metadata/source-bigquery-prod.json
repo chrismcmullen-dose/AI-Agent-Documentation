@@ -1,0 +1,8 @@
+{
+  "source": "BigQuery (Prod)",
+  "last_sync": "2026-05-11T05:01:49.492526+00:00",
+  "row_count_current": 38209,
+  "row_count_7d_avg": 37943,
+  "row_count_delta": "+0.7%",
+  "error_rate_24h": 0.011
+}

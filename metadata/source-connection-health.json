@@ -1,0 +1,7 @@
+{
+  "dashboard_id": "source-connection-health",
+  "last_refreshed": "2026-05-15T11:57:07.411350+00:00",
+  "last_published_at": "2026-05-15T12:23:07.411350+00:00",
+  "row_count": 7305,
+  "error_rate_24h": 0.0052
+}

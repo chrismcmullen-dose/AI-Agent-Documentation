@@ -1,0 +1,50 @@
+{
+  "dashboard_id": "purity-test-data-health",
+  "last_refreshed": "2026-05-15T03:09:16.164200+00:00",
+  "last_published_at": "2026-05-15T03:09:16.164202+00:00",
+  "row_count": 10,
+  "error_rate_24h": 0.0,
+  "sources": [
+    {
+      "name": "Shopify",
+      "status": "fresh"
+    },
+    {
+      "name": "Amazon SP-API",
+      "status": "watch"
+    },
+    {
+      "name": "Skio",
+      "status": "watch"
+    },
+    {
+      "name": "Klaviyo",
+      "status": "fresh"
+    },
+    {
+      "name": "BigQuery (Prod)",
+      "status": "stale"
+    },
+    {
+      "name": "SPINS",
+      "status": "fresh"
+    },
+    {
+      "name": "Triple Whale",
+      "status": "fresh"
+    },
+    {
+      "name": "ShipStation",
+      "status": "watch"
+    },
+    {
+      "name": "Gorgias",
+      "status": "watch"
+    },
+    {
+      "name": "Google Analytics",
+      "status": "fresh"
+    }
+  ],
+  "has_stale": true
+}
